@@ -111,6 +111,7 @@ else o coordenador atribui operador e janela a cada tarefa, define a obrigatorie
           S -> TP : acionar()
         end
         S -> TP : atribuir(responsavel, inicio, fim)
+        note right of TP : a duração planejada passa a ser\nfim − início; a do modelo não\nlimita a janela (RN2; RF-5)
         S -> TP : definirObrigatoria(obrigatoria)
       end
       S -> P : tarefasSemResponsavel()

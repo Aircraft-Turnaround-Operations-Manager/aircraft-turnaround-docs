@@ -159,7 +159,7 @@ As tabelas abaixo são **geradas** pelo script `scripts/gerar_matriz_rastreabili
 | US004-CA4 | CT-A035 |
 | US004-CA5 | CT-A039, CT-A040 |
 | US004-CA6 | CT-A111 |
-| US005-CA1 | CT-A043, CT-A044, CT-A051, CT-A054 |
+| US005-CA1 | CT-A043, CT-A044, CT-A051, CT-A054, CT-A112 |
 | US005-CA2 | CT-A045, CT-A046 |
 | US005-CA3 | CT-A047, CT-A048, CT-A049, CT-A053, CT-A080 |
 | US005-CA4 | CT-A050 |
