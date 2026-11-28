@@ -34,7 +34,8 @@ SERVICOS = {'cadastro': 'Cadastro e Planejamento', 'execucao': 'Execução em So
 COMPARTILHADOS = ('contrato', 'comum')
 PRIMITIVOS = {'String', 'Integer', 'Boolean', 'Date', 'DateTime', 'Real', 'UUID'}
 TECNICAS = {'registro_auditoria': 'comum.RegistroAuditoria', 'aviso_saida': 'comum.AvisoSaida',
-            'aviso_processado': 'comum.AvisoProcessado', 'pedido_pendente': 'excecoes.PedidoPendente'}
+            'aviso_processado': 'comum.AvisoProcessado', 'pedido_pendente': 'excecoes.PedidoPendente',
+            'chave_pedido': 'execucao.ChavePedido'}
 SQL_UML = [('CHAR(36)', {'UUID'}), ('VARCHAR', {'String'}), ('CHAR', {'String'}), ('CLOB', {'String'}),
            ('INTEGER', {'Integer'}), ('BOOLEAN', {'Boolean'}), ('DATE', {'Date'}), ('TIMESTAMP', {'DateTime'})]
 

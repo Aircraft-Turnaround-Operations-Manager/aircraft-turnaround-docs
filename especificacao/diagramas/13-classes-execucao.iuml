@@ -3,7 +3,9 @@
 ' (regras 3 a 6 da ADR-0015). O Motor de Eventos daqui é o MarcoService (UC20) e o PropagacaoService (UC21).
 ' Gravação: o Turnaround é o todo; TurnaroundRepository.salvar grava o turnaround e as partes (tarefas, marcos,
 ' correções, registros, leituras e histórico). Os repositórios das partes só consultam. Toda ação que muda o
-' turnaround ou uma tarefa começa por buscarComTrava (ADR-0018) e confere aceitaRegistros (RF-44).
+' turnaround ou uma tarefa começa por buscarComTrava (ADR-0018) e confere aceitaRegistros (RF-44). Os pedidos do
+' Exceções e Liberação gravam a chave do pedido (ChavePedido) na mesma transação; a consulta da retomada também, como
+' "Não aplicado", e o pedido que chega depois com essa chave é recusado (ADR-0020; #301).
 
 namespace execucao {
 
@@ -181,6 +183,19 @@ namespace execucao {
     - ocorridoEm: DateTime
     - autorId: UUID [0..1]
     - causaId: UUID
+  }
+
+  ' ---------- técnica: chave dos pedidos do Exceções e Liberação (ADR-0020; #301) ----------
+
+  enum SituacaoChavePedido <<enumeration>> {
+    Aplicado
+    Não aplicado
+  }
+
+  class ChavePedido <<entity>> {
+    - registroId: UUID
+    - situacao: SituacaoChavePedido
+    - gravadoEm: DateTime
   }
 
   execucao.Turnaround "1" *-- "*" execucao.Tarefa : tarefas
@@ -464,6 +479,7 @@ namespace execucao {
   class TurnaroundService <<service>> {
     - turnarounds: TurnaroundRepository
     - tarefas: TarefaRepository
+    - chaves: ChavePedidoRepository
     - propagacao: PropagacaoService
     - auditoria: AuditoriaService
     - publicador: PublicadorAvisos
@@ -484,6 +500,7 @@ namespace execucao {
   class AtribuicaoService <<service>> {
     - turnarounds: TurnaroundRepository
     - tarefas: TarefaRepository
+    - chaves: ChavePedidoRepository
     - registros: RegistroTarefaRepository
     - cadastro: CadastroCliente
     - notificador: ListaTarefasNotificador
@@ -496,6 +513,7 @@ namespace execucao {
   class ReplanejamentoService <<service>> {
     - tarefas: TarefaRepository
     - turnarounds: TurnaroundRepository
+    - chaves: ChavePedidoRepository
     - cadastro: CadastroCliente
     - propagacao: PropagacaoService
     - auditoria: AuditoriaService
@@ -554,6 +572,12 @@ namespace execucao {
 
   interface LeituraQrCodeRepository <<repository>> {
     + buscarPorRequisicao(requisicaoId: UUID): LeituraQrCode
+  }
+
+  ' Grava a chave com a situação dada se ela ainda não existe e devolve a situação gravada. A chave é única: a gravação
+  ' espera a transação que gravou a mesma chave e ainda não terminou, e assim o pedido e a consulta não se cruzam.
+  interface ChavePedidoRepository <<repository>> {
+    + gravarOuBuscar(registroId: UUID, situacao: SituacaoChavePedido): SituacaoChavePedido
   }
 
   interface CodigoAtrasoRepository <<repository>> {
@@ -644,6 +668,10 @@ namespace execucao {
   execucao.ReplanejamentoService --> execucao.TurnaroundRepository
   execucao.ReplanejamentoService --> execucao.CadastroCliente
   execucao.ReplanejamentoService --> execucao.PropagacaoService
+  execucao.TurnaroundService --> execucao.ChavePedidoRepository
+  execucao.AtribuicaoService --> execucao.ChavePedidoRepository
+  execucao.ReplanejamentoService --> execucao.ChavePedidoRepository
+  execucao.ChavePedidoRepository ..> execucao.ChavePedido
   execucao.CodigoAtrasoService --> execucao.CodigoAtrasoRepository
   execucao.ConsumidorAvisosExecucao --> execucao.TurnaroundService
   execucao.AtribuicaoService ..> execucao.OperadorDisponivel
