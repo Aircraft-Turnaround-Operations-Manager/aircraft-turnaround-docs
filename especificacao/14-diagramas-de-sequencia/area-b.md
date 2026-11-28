@@ -3,7 +3,7 @@
 
 Os diagramas da área B mostram o serviço Execução em Solo, que é dono da tarefa, dos marcos e do estado do turnaround, como decide a ADR-0015 (tabela dos serviços e regra 4). Os participantes são as classes do item 13: telas («boundary»), controles («control»), serviços («service»), classes de negócio («entity»), repositórios («repository»), o `PublicadorAvisos` e o `ListaTarefasNotificador`, além do banco do serviço. Cada chamada ao banco cita a tabela do item 12 (Apêndice B.2). Toda ação do site passa pela `PortaDeEntrada`, e o fragmento `ref` "Verificar acesso na porta de entrada" resume a consulta ao Cadastro e Planejamento a cada ação (RNF-1; ADR-0023). As mensagens usam os métodos e os argumentos do item 13, e `python scripts/conferir_classes.py --sequencia` não acusa nenhuma mensagem da área B (C13.8).
 
-Todo registro que muda uma tarefa ou o turnaround segue o mesmo caminho, mostrado por inteiro no caso de uso (UC) 15 e repetido nos outros:
+Todo registro que muda uma tarefa ou o turnaround segue o mesmo caminho, mostrado por inteiro no UC15 e repetido nos outros:
 
 - O serviço confere primeiro o `requisicaoId`. Se a mesma requisição já foi gravada, ele devolve a resposta da primeira vez, sem gravar de novo (resposta perdida e envio repetido).
 - Depois, trava o turnaround até o fim da transação (`buscarComTrava`, fragmento `critical`; ADR-0015, regra 4, e ADR-0018). Com a trava, a classe de negócio confere o estado, o responsável da tarefa (`conferirResponsavel`) e se o turnaround ainda aceita registros (`aceitaRegistros`). As recusas voltam com 409 (estado), 403 (tarefa de outro operador) ou 422 (campo inválido), e nada é gravado.
@@ -17,15 +17,15 @@ Os avisos que a Execução em Solo publica usam o envelope comum da ADR-0016 (`E
 
 | Aviso | Quando | Dados | Quem recebe (item 13) |
 |---|---|---|---|
-| `ChegadaRegistrada` | UC12: o operador registra o horário real de chegada à posição (AIBT) | AIBT, horário do registro, estado "Em solo" e `versao` do turnaround | Monitoramento (`aplicarMarco`, `aplicarEstado`) |
+| `ChegadaRegistrada` | UC12: o operador registra o AIBT | AIBT, horário do registro, estado "Em solo" e `versao` do turnaround | Monitoramento (`aplicarMarco`, `aplicarEstado`) |
 | `AibtCorrigido` | UC13: o Coordenador de Turnaround corrige o AIBT, com o turnaround fora de "Liberado" | AIBT anterior e novo, horário da correção e `versao` do turnaround | Monitoramento, que recalcula a projeção (UC24, A3) |
 | `TarefaIniciada`, `TarefaConcluida`, `TarefaPausada`, `TarefaRetomada`, `TarefaMarcadaNaoAplicavel` | UC15 a UC18: o registro do operador é aceito | tarefa, registro, estado novo, `versao` e horário da ação; na pausa, também a justificativa e o código de atraso | Monitoramento (`aplicarTarefa`) |
 | `EstadoTarefaPropagado` | UC21: uma tarefa muda de estado pela propagação | tarefa, estado anterior e novo, `versao` | Monitoramento (`aplicarTarefa`) |
 | `EstadoTurnaroundAlterado` | UC21: o turnaround passa para "Operações em andamento" ou "Pronto para liberação" | estado anterior e novo e `versao` do turnaround | Monitoramento (`aplicarEstado`) |
 | `MarcoRegistrado` | UC20: o Motor de Eventos grava o início real do atendimento em solo (ACGT), o início real do embarque (ASBT) ou o fim real do atendimento em solo (AEGT) | tipo, horário, registro de origem e `versao` do turnaround | Monitoramento (`aplicarMarco`) |
-| `TurnaroundEncerrado` | UC37: o operador registra o horário real de saída da posição (AOBT) | AOBT, estado "Fora de bloco", os usuários vinculados ao turnaround e `versao` do turnaround | Cadastro e Planejamento (`aplicarEncerramento`, prazo dos dados pessoais; ADR-0023, ponto 6), Exceções e Liberação (`aplicarAobt`) e Monitoramento (`aplicarMarco`, `aplicarEstado`) |
+| `TurnaroundEncerrado` | UC37: o operador registra o AOBT | AOBT, estado "Fora de bloco", os usuários vinculados ao turnaround e `versao` do turnaround | Cadastro e Planejamento (`aplicarEncerramento`, prazo dos dados pessoais; ADR-0023, ponto 6), Exceções e Liberação (`aplicarAobt`) e Monitoramento (`aplicarMarco`, `aplicarEstado`) |
 
-O horário-alvo de prontidão (TOBT) vigente e o horário real de prontidão (ARDT) aparecem só como cópias, para exibir (item 12, seção 12.5.2). Quem os grava é o Exceções e Liberação.
+O TOBT vigente e o horário real de prontidão (ARDT) aparecem só como cópias, para exibir (item 12, seção 12.5.2). Quem os grava é o Exceções e Liberação.
 
 Os fluxos agrupados, que não mudam a interação, são estes:
 
