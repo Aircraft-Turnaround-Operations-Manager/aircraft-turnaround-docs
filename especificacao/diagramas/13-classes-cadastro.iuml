@@ -5,7 +5,8 @@
 ' pendente", com a chave e o conteúdo, e só então chama a Execução em Solo (receberPlano). Com a resposta positiva, aplica o
 ' conteúdo e marca "Confirmado"; com a recusa, descarta o envio e o plano fica como estava. Num plano confirmado, toda
 ' mudança (aplicar modelo, responsáveis, dependências) segue o mesmo caminho, e a Execução em Solo recusa depois do primeiro
-' início (ADR-0015, regra 5). Depois de uma queda, a RetomadaConfirmacaoPlano reenvia com a mesma chave. A entrada pela classe de negócio ignora identificador, autor,
+' início (ADR-0015, regra 5). Depois de uma queda, e a cada minuto com o serviço no ar, a RetomadaConfirmacaoPlano reenvia com
+' a mesma chave (#307). A entrada pela classe de negócio ignora identificador, autor,
 ' horários e senhaHash, que o servidor define.
 
 namespace cadastro {
@@ -138,12 +139,13 @@ namespace cadastro {
     - situacao: SituacaoPlano
     - chaveConfirmacao: UUID [0..1]
     - envioPendente: String [0..1]
+    - envioPendenteEm: DateTime [0..1]
     - tarefas: List<TarefaPlano>
     + estaConfirmado(): Boolean
     + aceitaEdicao(): Boolean
     + permiteComPassageiros(): Boolean
     + tarefasSemResponsavel(): List<TarefaPlano>
-    + iniciarConfirmacao(chave: UUID, conteudo: String): void
+    + iniciarConfirmacao(chave: UUID, conteudo: String, momento: DateTime): void
     + confirmar(autor: Usuario, momento: DateTime): void
     + desfazerConfirmacao(): void
   }
@@ -412,7 +414,7 @@ namespace cadastro {
     - conferirPolitica(plano: Plano): void
     - conferirEquipesAtivas(modelo: ModeloTarefa): void
     - enviarPlano(plano: Plano): void
-    + retomarConfirmacoes(): void
+    + retomarConfirmacoes(limite: DateTime): void
   }
 
   class PoliticaAbastecimentoService <<service>> {
@@ -478,7 +480,7 @@ namespace cadastro {
     + buscarComTrava(turnaroundId: UUID): Plano
     + listarTarefasNaoConfirmadasDaEquipe(equipeId: UUID): List<TarefaPlano>
     + listarTarefasNaoConfirmadasDoResponsavel(usuarioId: UUID): List<TarefaPlano>
-    + listarConfirmacaoPendente(): List<Plano>
+    + listarConfirmacaoPendente(limite: DateTime): List<Plano>
     + salvar(plano: Plano): void
     + excluir(plano: Plano): void
   }
@@ -582,9 +584,12 @@ namespace cadastro {
     - nome: String
   }
 
-  ' Ao voltar de uma queda, reenvia os planos com confirmação pendente, com a mesma chave (ADR-0023, ponto 5; RNF-20).
+  ' Ao iniciar, reenvia todo plano com confirmação pendente; depois, a cada minuto, só os com envio anterior ao tempo limite
+  ' da chamada à Execução em Solo, para não reenviar um plano ainda à espera da resposta. Reenvia sempre com a mesma chave
+  ' (ADR-0023, ponto 5; RNF-20); sem resposta, o plano fica pendente para a próxima vez (#307).
   class RetomadaConfirmacaoPlano <<scheduler>> {
     - planos: PlanoService
+    + executar(momento: DateTime): void
     + executarAoIniciar(): void
   }
 

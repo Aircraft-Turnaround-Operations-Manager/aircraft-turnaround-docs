@@ -127,10 +127,10 @@ else o coordenador atribui operador e janela a cada tarefa, define a obrigatorie
         G --> V : 422
         V --> CO : indica o conflito e volta ao passo 3, sem alterar o último plano (E2.1)
       else plano válido
-        S -> P : iniciarConfirmacao(chave, conteudo)
+        S -> P : iniciarConfirmacao(chave, conteudo, momento)
         S -> PR : salvar(plano)
         activate PR
-        PR -> DB : UPDATE plano SET situacao = 'Confirmação pendente', chave_confirmacao, envio_pendente
+        PR -> DB : UPDATE plano SET situacao = 'Confirmação pendente', chave_confirmacao, envio_pendente,\nenvio_pendente_em
         alt E4: falha de gravação antes do envio
           PR --> S : erro; a transação é desfeita, e nada é enviado à Execução em Solo
           S --> PC : falha técnica
@@ -160,7 +160,7 @@ else o coordenador atribui operador e janela a cada tarefa, define a obrigatorie
       S -> P : desfazerConfirmacao()
       S -> PR : salvar(plano)
       activate PR
-      PR -> DB : UPDATE plano SET situacao anterior, chave_confirmacao e envio_pendente vazios
+      PR -> DB : UPDATE plano SET situacao anterior, chave_confirmacao, envio_pendente e envio_pendente_em vazios
       deactivate PR
       S --> PC : recusa
       PC --> G : 409
@@ -175,13 +175,18 @@ else o coordenador atribui operador e janela a cada tarefa, define a obrigatorie
       PC --> G : 503
       G --> V : 503
       V --> CO : informa a falha (E4.1); a nova tentativa do coordenador reenvia o mesmo envio,\ncom a mesma chave (E4.2), sem esperar o Cadastro reiniciar
-      opt o Cadastro caiu depois do envio
-        RT -> RT : executarAoIniciar()
+      opt retomada: o Cadastro voltou de uma queda, ou a rodada de cada minuto com o serviço no ar (#307)
+        alt o Cadastro caiu depois do envio
+          RT -> RT : executarAoIniciar()
+        else a cada minuto
+          RT -> RT : executar(momento)
+        end
         activate RT
-        RT -> S : retomarConfirmacoes()
-        S -> PR : listarConfirmacaoPendente()
+        RT -> S : retomarConfirmacoes(limite)
+        note right of RT : ao iniciar, todos os planos pendentes; a cada minuto, limite = momento − tempo limite\nda chamada à Execução em Solo: só os planos cujo envio já terminou sem resposta,\npara não reenviar um plano ainda à espera da resposta
+        S -> PR : listarConfirmacaoPendente(limite)
         activate PR
-        PR -> DB : SELECT plano WHERE situacao = 'Confirmação pendente'
+        PR -> DB : SELECT plano WHERE situacao = 'Confirmação pendente' AND envio_pendente_em < limite
         deactivate PR
         S -> EX : receberPlano(plano com a mesma chave)
         deactivate RT
@@ -217,7 +222,8 @@ else o coordenador atribui operador e janela a cada tarefa, define a obrigatorie
           E4.2: a nova tentativa reenvia o envio pendente com a mesma chave; a Execução
           em Solo reconhece a chave (Turnaround.chavePlano) e responde o mesmo aceite,
           sem aplicar o plano de novo (RNF-20), e o Cadastro grava "Confirmado" uma
-          única vez, com uma auditoria
+          única vez, com uma auditoria; sem nova tentativa, a RetomadaConfirmacaoPlano
+          faz o mesmo reenvio na rodada de cada minuto (#307)
         end note
       else gravado
         S --> PC : plano
