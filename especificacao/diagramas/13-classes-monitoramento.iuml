@@ -402,7 +402,7 @@ namespace monitoramento {
 
   ' Ordem dos avisos (item 12, seção 12.5.2): tarefa, estado e marcos pela versão; previsão e TOBT vigente pelo ocorridoEm.
   ' aplicarPlano não sobrescreve a tarefa que já recebeu aviso da Execução em Solo (versaoOrigem > 0),
-  ' e aplicarTarefa de tarefa desconhecida cria a cópia com o que o aviso traz (item 12, seção 12.4).
+  ' e aplicarTarefa de tarefa desconhecida cria a cópia com o que o aviso traz (item 12, seção 12.5.3).
   ' O aviso que traz marco e estado (chegada e encerramento) é aplicado por um método só, com uma conferência da versão:
   ' fora de ordem, nada é aplicado; senão, aplica o marco e o estado (TurnaroundMonitorado.aplicarMarco e aplicarEstado) e grava os dois de uma vez.
   class CopiaService <<service>> {
