@@ -114,7 +114,7 @@ UC12 a UC19 e UC37. A `FilaRegistrosSemConexao` guarda no celular o registro e a
 
 ### 13.5.4 Motor de Eventos: marcos, propagação, recálculo e alertas
 
-UC20, UC21, UC24, UC25 e o aviso de checagem do UC27. O `AgendadorMinuto` roda em intervalo menor que 5 segundos: confere os gatilhos que dependem do horário a cada execução e recalcula na virada do minuto (RF-22). A cópia no Monitoramento segue a ordem dos avisos do item 12 (seção 12.5.2): o aviso de tarefa só é aplicado se a versão for maior que a guardada, e o plano não sobrescreve a tarefa que já recebeu aviso da Execução em Solo. O aviso que traz marco e estado com a mesma versão, a chegada e o encerramento, é aplicado por um método só, com uma conferência da versão (`CopiaService.aplicarChegada` e `aplicarEncerramento`).
+UC20, UC21, UC24, UC25 e o aviso de checagem do UC27. O `AgendadorMinuto` roda em intervalo menor que 5 segundos: confere os gatilhos que dependem do horário a cada execução e recalcula na virada do minuto (RF-22). A cópia no Monitoramento segue a ordem dos avisos do item 12 (seção 12.5.2): o aviso de tarefa só é aplicado se a versão for maior que a guardada, e o plano não sobrescreve a tarefa que já recebeu aviso da Execução em Solo. O aviso que traz marco e estado com a mesma versão, a chegada, a liberação e o encerramento, é aplicado por um método só, com uma conferência da versão (`CopiaService.aplicarChegada`, `aplicarLiberacao` e `aplicarEncerramento`).
 
 A primeira vista mostra a parte do Motor de Eventos na Execução em Solo, que grava os marcos e propaga o estado; a segunda, a parte no Monitoramento, que recebe os avisos, recalcula e emite os alertas.
 
@@ -142,7 +142,7 @@ UC30, UC35 e UC36. A decisão é da Execução em Solo, que é a dona da tarefa;
 
 ### 13.5.8 Liberação e saída da posição
 
-UC32 e UC37. O Exceções e Liberação confere as exceções e pede a liberação; a Execução em Solo confere o estado e as tarefas, grava "Liberado" e responde, e só então o horário real de prontidão (ARDT) é gravado no Exceções e Liberação (`Liberacao`), que o avisa ao Monitoramento (RF-31) (ADR-0015, regra 6). O AOBT registrado na saída vai por aviso ao Cadastro, ao Exceções e Liberação e ao Monitoramento.
+UC32 e UC37. O Exceções e Liberação confere as exceções e pede a liberação; a Execução em Solo confere o estado e as tarefas, grava "Liberado" e responde, e só então o horário real de prontidão (ARDT) é gravado no Exceções e Liberação (`Liberacao`) (ADR-0015, regra 6). O Monitoramento recebe o ARDT da Execução em Solo, que o guarda ao gravar "Liberado" e o envia no aviso desse estado, com a versão do turnaround (`aplicarLiberacao`, com uma conferência da versão; RF-31; #275). O AOBT registrado na saída vai por aviso ao Cadastro, ao Exceções e Liberação e ao Monitoramento.
 
 ![Diagrama de classes — liberação e saída da posição](diagramas/13-classes-tecnica-liberacao.png)
 
