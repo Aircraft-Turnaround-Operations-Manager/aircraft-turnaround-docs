@@ -1,1340 +1,1412 @@
 {
   "AGENTS.md": {
-    "mtime": 1795817369.8359983,
-    "seen": 1795820141.1133952,
-    "ast_hash": "3d731027c66f4a324e06898bac5b0179",
-    "semantic_hash": "3d731027c66f4a324e06898bac5b0179"
+    "mtime": 1795893426.0619206,
+    "seen": 1795893875.3015783,
+    "ast_hash": "ad0841a62e50a1fbd867a03b5b60368f",
+    "semantic_hash": "ad0841a62e50a1fbd867a03b5b60368f"
   },
   "CLAUDE.md": {
-    "mtime": 1795817369.8405578,
-    "seen": 1795820141.1133974,
+    "mtime": 1795893426.0629299,
+    "seen": 1795893875.3015802,
     "ast_hash": "5c24644a54eae7e0af3d7e1db45a1a58",
     "semantic_hash": "5c24644a54eae7e0af3d7e1db45a1a58"
   },
   "CONTEXT.md": {
-    "mtime": 1795817369.8405578,
-    "seen": 1795820141.113398,
-    "ast_hash": "d5586f7027a873c437f5b914cf7fceba",
-    "semantic_hash": "d5586f7027a873c437f5b914cf7fceba"
+    "mtime": 1795893426.0639596,
+    "seen": 1795893875.3015814,
+    "ast_hash": "f588e82395d80619d8018c2756342373",
+    "semantic_hash": "f588e82395d80619d8018c2756342373"
   },
   "README.md": {
-    "mtime": 1795817369.8405578,
-    "seen": 1795820141.1133993,
+    "mtime": 1795893426.0649288,
+    "seen": 1795893875.3015823,
     "ast_hash": "725d03129954643e4e0eaef44ffa1ce2",
     "semantic_hash": "725d03129954643e4e0eaef44ffa1ce2"
   },
   "docs/adr/0001-referencia-horario-tobt-mais-5-min.md": {
-    "mtime": 1795817369.8443177,
-    "seen": 1795820141.1134002,
+    "mtime": 1795893426.0659266,
+    "seen": 1795893875.301583,
     "ast_hash": "fb7e7eae2b21111291895c679d3591b0",
     "semantic_hash": "fb7e7eae2b21111291895c679d3591b0"
   },
   "docs/adr/0002-metas-percentuais-80.md": {
-    "mtime": 1795817369.844799,
-    "seen": 1795820141.1134014,
+    "mtime": 1795893426.0669336,
+    "seen": 1795893875.3015842,
     "ast_hash": "0e53d3201a6875f46650cdc0121d02c4",
     "semantic_hash": "0e53d3201a6875f46650cdc0121d02c4"
   },
   "docs/adr/0003-atualizar-previsao-na-antecipacao.md": {
-    "mtime": 1795817369.844799,
-    "seen": 1795820141.1134024,
+    "mtime": 1795893426.0669336,
+    "seen": 1795893875.3015852,
     "ast_hash": "2cb64a3b003e8383cc9121cfba859599",
     "semantic_hash": "2cb64a3b003e8383cc9121cfba859599"
   },
   "docs/adr/0004-quatro-atores-e-autoridade-de-liberacao.md": {
-    "mtime": 1795817369.844799,
-    "seen": 1795820141.1134033,
+    "mtime": 1795893426.0679255,
+    "seen": 1795893875.3015862,
     "ast_hash": "9332472f120bde5c09a802504a1994c8",
     "semantic_hash": "9332472f120bde5c09a802504a1994c8"
   },
   "docs/adr/0005-abastecimento-com-passageiros-configuravel.md": {
-    "mtime": 1795817369.844799,
-    "seen": 1795820141.1134045,
+    "mtime": 1795893426.0679255,
+    "seen": 1795893875.301587,
     "ast_hash": "2d12a1d14c9f5cf50f1e0f057c95876e",
     "semantic_hash": "2d12a1d14c9f5cf50f1e0f057c95876e"
   },
   "docs/adr/0006-codigos-de-atraso-tabela-anac.md": {
-    "mtime": 1795817369.844799,
-    "seen": 1795820141.1134057,
+    "mtime": 1795893426.0689416,
+    "seen": 1795893875.3015883,
     "ast_hash": "f358655da2f4907d40f2822135c9b529",
     "semantic_hash": "f358655da2f4907d40f2822135c9b529"
   },
   "docs/adr/0007-dados-do-operador-e-qr-code.md": {
-    "mtime": 1795817369.844799,
-    "seen": 1795820141.1134064,
+    "mtime": 1795893426.0689416,
+    "seen": 1795893875.3015893,
     "ast_hash": "409b96db64bff1588186e52d98fc4e92",
     "semantic_hash": "409b96db64bff1588186e52d98fc4e92"
   },
   "docs/adr/0008-siglas-a-cdm-com-nome-em-portugues.md": {
-    "mtime": 1795817369.844799,
-    "seen": 1795820141.1134074,
+    "mtime": 1795893426.0699277,
+    "seen": 1795893875.30159,
     "ast_hash": "d7ad0a5d04fb6f5959fb8f9097c6abe2",
     "semantic_hash": "d7ad0a5d04fb6f5959fb8f9097c6abe2"
   },
   "docs/adr/0009-nome-coordenador-de-turnaround.md": {
-    "mtime": 1795817369.8484812,
-    "seen": 1795820141.1134083,
+    "mtime": 1795893426.0699277,
+    "seen": 1795893875.3015912,
     "ast_hash": "42e6008fc628f33c74be511ae8011e2c",
     "semantic_hash": "42e6008fc628f33c74be511ae8011e2c"
   },
   "docs/adr/README.md": {
-    "mtime": 1795817369.857144,
-    "seen": 1795820141.1134245,
-    "ast_hash": "5d231a04956dba9a62a12d56f7fff077",
-    "semantic_hash": "5d231a04956dba9a62a12d56f7fff077"
+    "mtime": 1795893426.0796487,
+    "seen": 1795893875.3016071,
+    "ast_hash": "e2cecf70ed0026c8d89af183ff1947f8",
+    "semantic_hash": "e2cecf70ed0026c8d89af183ff1947f8"
   },
   "docs/agents/domain.md": {
-    "mtime": 1795817369.857144,
-    "seen": 1795820141.1134255,
+    "mtime": 1795893426.0806558,
+    "seen": 1795893875.301608,
     "ast_hash": "2c5f2c5f8b714234251bc55dbfdc0da0",
     "semantic_hash": "2c5f2c5f8b714234251bc55dbfdc0da0"
   },
   "docs/agents/issue-tracker.md": {
-    "mtime": 1795817369.857144,
-    "seen": 1795820141.1134262,
+    "mtime": 1795893426.0806558,
+    "seen": 1795893875.301609,
     "ast_hash": "744b02931f517ab68b446e8b3c757bdb",
     "semantic_hash": "744b02931f517ab68b446e8b3c757bdb"
   },
   "docs/agents/triage-labels.md": {
-    "mtime": 1795817369.857144,
-    "seen": 1795820141.1134272,
+    "mtime": 1795893426.0806558,
+    "seen": 1795893875.30161,
     "ast_hash": "85409347dbf487c8a25c9dac59708b83",
     "semantic_hash": "85409347dbf487c8a25c9dac59708b83"
   },
   "entregas/ra1-criterios-de-aceite.md": {
-    "mtime": 1795817369.8609788,
-    "seen": 1795820141.1134298,
+    "mtime": 1795893426.0851696,
+    "seen": 1795893875.301613,
     "ast_hash": "a3e088308d3219b3bf3f94c5e112dae9",
     "semantic_hash": "a3e088308d3219b3bf3f94c5e112dae9"
   },
   "entregas/ra1-tarefas.md": {
-    "mtime": 1795817369.886303,
-    "seen": 1795820141.1134343,
+    "mtime": 1795893426.114389,
+    "seen": 1795893875.3016171,
     "ast_hash": "8e18a443de8d53fe05c947041848aba0",
     "semantic_hash": "8e18a443de8d53fe05c947041848aba0"
   },
   "especificacao/01-3-objetivos.md": {
-    "mtime": 1795817369.8905945,
-    "seen": 1795820141.1134381,
+    "mtime": 1795893426.116388,
+    "seen": 1795893875.301621,
     "ast_hash": "c7c35f02c1596cb78964d09f13e6428f",
     "semantic_hash": "c7c35f02c1596cb78964d09f13e6428f"
   },
   "especificacao/02-e-nao-e-faz-nao-faz.md": {
-    "mtime": 1795817369.8905945,
-    "seen": 1795820141.113439,
+    "mtime": 1795893426.11739,
+    "seen": 1795893875.301622,
     "ast_hash": "bbab911d458d353333ce301de51cadf5",
     "semantic_hash": "bbab911d458d353333ce301de51cadf5"
   },
   "especificacao/03-visao-do-produto.md": {
-    "mtime": 1795817369.8905945,
-    "seen": 1795820141.11344,
+    "mtime": 1795893426.11739,
+    "seen": 1795893875.3016229,
     "ast_hash": "3b9b2e3166ac73e290bca9dc06969217",
     "semantic_hash": "3b9b2e3166ac73e290bca9dc06969217"
   },
   "especificacao/04-mapeamento-de-negocios.md": {
-    "mtime": 1795817369.8905945,
-    "seen": 1795820141.113441,
+    "mtime": 1795893426.1183896,
+    "seen": 1795893875.3016238,
     "ast_hash": "882ca0014bc6ece38e40f98a8c91cc81",
     "semantic_hash": "882ca0014bc6ece38e40f98a8c91cc81"
   },
   "especificacao/05-atores-usuarios.md": {
-    "mtime": 1795817369.894307,
-    "seen": 1795820141.113442,
+    "mtime": 1795893426.1183896,
+    "seen": 1795893875.3016248,
     "ast_hash": "7f8d206822e97c269886cb703dff8c3b",
     "semantic_hash": "7f8d206822e97c269886cb703dff8c3b"
   },
   "especificacao/06-requisitos-funcionais/00-item.md": {
-    "mtime": 1795817369.8946934,
-    "seen": 1795820141.1134431,
+    "mtime": 1795893426.119389,
+    "seen": 1795893875.301626,
     "ast_hash": "9961340baf922853ccc6df512d957707",
     "semantic_hash": "9961340baf922853ccc6df512d957707"
   },
   "especificacao/06-requisitos-funcionais/area-a.md": {
-    "mtime": 1795817369.8946934,
-    "seen": 1795820141.1134439,
+    "mtime": 1795893426.119389,
+    "seen": 1795893875.3016274,
     "ast_hash": "9920d90668e43cd66f6c57a9cb5f6950",
     "semantic_hash": "9920d90668e43cd66f6c57a9cb5f6950"
   },
   "especificacao/06-requisitos-funcionais/area-b.md": {
-    "mtime": 1795817369.8946934,
-    "seen": 1795820141.1134512,
+    "mtime": 1795893426.1203895,
+    "seen": 1795893875.301628,
     "ast_hash": "163011d1d26d42903176a675f0a6bd79",
     "semantic_hash": "163011d1d26d42903176a675f0a6bd79"
   },
   "especificacao/06-requisitos-funcionais/area-c.md": {
-    "mtime": 1795817369.8946934,
-    "seen": 1795820141.1134522,
-    "ast_hash": "4cb1c3a862b1ff0daf83080822bc87fe",
-    "semantic_hash": "4cb1c3a862b1ff0daf83080822bc87fe"
+    "mtime": 1795893426.1203895,
+    "seen": 1795893875.3016288,
+    "ast_hash": "33abadf3fff547fc0cbf57f101836af0",
+    "semantic_hash": "33abadf3fff547fc0cbf57f101836af0"
   },
   "especificacao/06-requisitos-funcionais/area-d.md": {
-    "mtime": 1795817369.8946934,
-    "seen": 1795820141.1134534,
+    "mtime": 1795893426.1203895,
+    "seen": 1795893875.3016303,
     "ast_hash": "329fd40cfee5db8b2d1990799ae6a02b",
     "semantic_hash": "329fd40cfee5db8b2d1990799ae6a02b"
   },
   "especificacao/07-estorias-de-usuario/00-item.md": {
-    "mtime": 1795817369.8946934,
-    "seen": 1795820141.113454,
+    "mtime": 1795893426.1218958,
+    "seen": 1795893875.301631,
     "ast_hash": "6bb3d41193207e31bc1bbdca77f4d742",
     "semantic_hash": "6bb3d41193207e31bc1bbdca77f4d742"
   },
   "especificacao/07-estorias-de-usuario/area-a.md": {
-    "mtime": 1795817369.8946934,
-    "seen": 1795820141.113455,
+    "mtime": 1795893426.1229029,
+    "seen": 1795893875.301632,
     "ast_hash": "070271debcdd3498af3b69902fdfa194",
     "semantic_hash": "070271debcdd3498af3b69902fdfa194"
   },
   "especificacao/07-estorias-de-usuario/area-b.md": {
-    "mtime": 1795817369.8984265,
-    "seen": 1795820141.113456,
+    "mtime": 1795893426.1229029,
+    "seen": 1795893875.3016331,
     "ast_hash": "913a3aa1ccb68d528ccbf5a759ec8314",
     "semantic_hash": "913a3aa1ccb68d528ccbf5a759ec8314"
   },
   "especificacao/07-estorias-de-usuario/area-c.md": {
-    "mtime": 1795817369.8987916,
-    "seen": 1795820141.1134572,
+    "mtime": 1795893426.1229029,
+    "seen": 1795893875.3016338,
     "ast_hash": "29f343e33a8a48c8929b12f9658a98d9",
     "semantic_hash": "29f343e33a8a48c8929b12f9658a98d9"
   },
   "especificacao/07-estorias-de-usuario/area-d.md": {
-    "mtime": 1795817369.8987916,
-    "seen": 1795820141.1134582,
+    "mtime": 1795893426.1244087,
+    "seen": 1795893875.301635,
     "ast_hash": "5598ccf728b6f6c0fed8d689a4d4a052",
     "semantic_hash": "5598ccf728b6f6c0fed8d689a4d4a052"
   },
   "especificacao/08-requisitos-nao-funcionais/00-item.md": {
-    "mtime": 1795817369.8987916,
-    "seen": 1795820141.1134589,
+    "mtime": 1795893426.1254158,
+    "seen": 1795893875.301636,
     "ast_hash": "a5e425fd9fed7ff73841a0e11f644a64",
     "semantic_hash": "a5e425fd9fed7ff73841a0e11f644a64"
   },
   "especificacao/08-requisitos-nao-funcionais/area-a.md": {
-    "mtime": 1795817369.8987916,
-    "seen": 1795820141.11346,
+    "mtime": 1795893426.1254158,
+    "seen": 1795893875.3016372,
     "ast_hash": "bc0fb1b97895dd52a5c4536fd4c2818f",
     "semantic_hash": "bc0fb1b97895dd52a5c4536fd4c2818f"
   },
   "especificacao/08-requisitos-nao-funcionais/area-b.md": {
-    "mtime": 1795817369.8987916,
-    "seen": 1795820141.113461,
+    "mtime": 1795893426.1264143,
+    "seen": 1795893875.301638,
     "ast_hash": "99b6eb73ec400f542be5072fe302ae26",
     "semantic_hash": "99b6eb73ec400f542be5072fe302ae26"
   },
   "especificacao/08-requisitos-nao-funcionais/area-c.md": {
-    "mtime": 1795817369.8987916,
-    "seen": 1795820141.113462,
+    "mtime": 1795893426.1264143,
+    "seen": 1795893875.3016388,
     "ast_hash": "9245931b526c3bc0bc803b516d18abb8",
     "semantic_hash": "9245931b526c3bc0bc803b516d18abb8"
   },
   "especificacao/08-requisitos-nao-funcionais/area-d.md": {
-    "mtime": 1795817369.9019334,
-    "seen": 1795820141.1134627,
+    "mtime": 1795893426.1274145,
+    "seen": 1795893875.3016398,
     "ast_hash": "c66d9ed7dcc582dfe087f9bfe8f77f80",
     "semantic_hash": "c66d9ed7dcc582dfe087f9bfe8f77f80"
   },
   "especificacao/09-diagrama-geral-de-casos-de-uso.md": {
-    "mtime": 1795817369.9019334,
-    "seen": 1795820141.1134639,
+    "mtime": 1795893426.1274145,
+    "seen": 1795893875.3016407,
     "ast_hash": "b55434d98c3d91214baf84c6f8db0bf8",
     "semantic_hash": "b55434d98c3d91214baf84c6f8db0bf8"
   },
   "especificacao/10-especificacoes-de-caso-de-uso/00-item.md": {
-    "mtime": 1795817369.9029665,
-    "seen": 1795820141.1134646,
+    "mtime": 1795893426.1284165,
+    "seen": 1795893875.3016417,
     "ast_hash": "19c358f65b8782a3e90132a108a549a2",
     "semantic_hash": "19c358f65b8782a3e90132a108a549a2"
   },
   "especificacao/10-especificacoes-de-caso-de-uso/area-a.md": {
-    "mtime": 1795817369.9029665,
-    "seen": 1795820141.1134658,
+    "mtime": 1795893426.1294165,
+    "seen": 1795893875.301643,
     "ast_hash": "ab7d55afb4dd75d6f9cb1b1a8b665464",
     "semantic_hash": "ab7d55afb4dd75d6f9cb1b1a8b665464"
   },
   "especificacao/10-especificacoes-de-caso-de-uso/area-b.md": {
-    "mtime": 1795817369.9029665,
-    "seen": 1795820141.1134667,
+    "mtime": 1795893426.1304162,
+    "seen": 1795893875.301644,
     "ast_hash": "8052e305b56e5b983b85ac03e022f27f",
     "semantic_hash": "8052e305b56e5b983b85ac03e022f27f"
   },
   "especificacao/10-especificacoes-de-caso-de-uso/area-c.md": {
-    "mtime": 1795817369.9029665,
-    "seen": 1795820141.1134677,
-    "ast_hash": "c95721cf2f5e9226265ffa091b7c948e",
-    "semantic_hash": "c95721cf2f5e9226265ffa091b7c948e"
+    "mtime": 1795893426.1314166,
+    "seen": 1795893875.3016448,
+    "ast_hash": "769d6d05c14a3f4401ac2728294a4e14",
+    "semantic_hash": "769d6d05c14a3f4401ac2728294a4e14"
   },
   "especificacao/10-especificacoes-de-caso-de-uso/area-d.md": {
-    "mtime": 1795817369.9068122,
-    "seen": 1795820141.1134684,
+    "mtime": 1795893426.13293,
+    "seen": 1795893875.3016458,
     "ast_hash": "fc0525cac4e596fdf724068c159eb954",
     "semantic_hash": "fc0525cac4e596fdf724068c159eb954"
   },
   "especificacao/11-diagrama-de-atividades.md": {
-    "mtime": 1795817370.0130322,
-    "seen": 1795820141.1134694,
-    "ast_hash": "d4dd52f08c826d9b29ae707212ff8498",
-    "semantic_hash": "d4dd52f08c826d9b29ae707212ff8498"
+    "mtime": 1795893426.239249,
+    "seen": 1795893875.3016467,
+    "ast_hash": "d360d5d93d65ee31c4a8d9fe43e1a422",
+    "semantic_hash": "d360d5d93d65ee31c4a8d9fe43e1a422"
   },
   "pesquisa/README.md": {
-    "mtime": 1795817370.445597,
-    "seen": 1795820141.1134846,
+    "mtime": 1795893426.6907222,
+    "seen": 1795893875.3016615,
     "ast_hash": "5377b12258a3c9b772e8464d4a1b5cfb",
     "semantic_hash": "5377b12258a3c9b772e8464d4a1b5cfb"
   },
   "pesquisa/fontes.md": {
-    "mtime": 1795817370.445597,
-    "seen": 1795820141.1134856,
+    "mtime": 1795893426.6917298,
+    "seen": 1795893875.3016622,
     "ast_hash": "3fa1fd54d5ecdf802873471a90140b8d",
     "semantic_hash": "3fa1fd54d5ecdf802873471a90140b8d"
   },
   "pesquisa/impacto/impacto-por-item.md": {
-    "mtime": 1795817370.4465952,
-    "seen": 1795820141.1134865,
+    "mtime": 1795893426.6917298,
+    "seen": 1795893875.301663,
     "ast_hash": "58550342cb5415056a1570bb889a857b",
     "semantic_hash": "58550342cb5415056a1570bb889a857b"
   },
   "pesquisa/impacto/insumos-rfs.md": {
-    "mtime": 1795817370.4465952,
-    "seen": 1795820141.1134877,
+    "mtime": 1795893426.693235,
+    "seen": 1795893875.301664,
     "ast_hash": "daafd7d58afce1b60d75d0d72d2adc74",
     "semantic_hash": "daafd7d58afce1b60d75d0d72d2adc74"
   },
   "pesquisa/impacto/insumos-rnfs.md": {
-    "mtime": 1795817370.4465952,
-    "seen": 1795820141.1134884,
+    "mtime": 1795893426.693235,
+    "seen": 1795893875.301665,
     "ast_hash": "49a4143ebc971a8724ef5fda892068dd",
     "semantic_hash": "49a4143ebc971a8724ef5fda892068dd"
   },
   "pesquisa/impacto/metricas-item-1.md": {
-    "mtime": 1795817370.447596,
-    "seen": 1795820141.1134894,
+    "mtime": 1795893426.6942441,
+    "seen": 1795893875.3016658,
     "ast_hash": "ce3d8e5fcf9dc7a90cdece90e068e63f",
     "semantic_hash": "ce3d8e5fcf9dc7a90cdece90e068e63f"
   },
   "pesquisa/similares/README.md": {
-    "mtime": 1795817370.4485288,
-    "seen": 1795820141.11349,
+    "mtime": 1795893426.6952443,
+    "seen": 1795893875.3016665,
     "ast_hash": "4b66aa95c27a206ce63d5e4c3f19d7de",
     "semantic_hash": "4b66aa95c27a206ce63d5e4c3f19d7de"
   },
   "pesquisa/similares/adb-safegate.md": {
-    "mtime": 1795817370.4485288,
-    "seen": 1795820141.1134913,
+    "mtime": 1795893426.696244,
+    "seen": 1795893875.3016677,
     "ast_hash": "69ce9a17e5ea7ab8276a77866fc38cd2",
     "semantic_hash": "69ce9a17e5ea7ab8276a77866fc38cd2"
   },
   "pesquisa/similares/assaia.md": {
-    "mtime": 1795817370.4485288,
-    "seen": 1795820141.1134923,
+    "mtime": 1795893426.696244,
+    "seen": 1795893875.3016684,
     "ast_hash": "ac3281591b004460809d99ba3a8907b5",
     "semantic_hash": "ac3281591b004460809d99ba3a8907b5"
   },
   "pesquisa/similares/inform-groundstar.md": {
-    "mtime": 1795817370.4485288,
-    "seen": 1795820141.113493,
+    "mtime": 1795893426.6982532,
+    "seen": 1795893875.3016691,
     "ast_hash": "718fb0650ab4d51455b25f8bd4f09f1a",
     "semantic_hash": "718fb0650ab4d51455b25f8bd4f09f1a"
   },
   "pesquisa/similares/lacunas-e-diferencial.md": {
-    "mtime": 1795817370.4485288,
-    "seen": 1795820141.1134937,
+    "mtime": 1795893426.6982532,
+    "seen": 1795893875.3016698,
     "ast_hash": "d4727da76221e8040187775a71872647",
     "semantic_hash": "d4727da76221e8040187775a71872647"
   },
   "pesquisa/similares/matriz-comparativa.md": {
-    "mtime": 1795817370.4485288,
-    "seen": 1795820141.1134949,
+    "mtime": 1795893426.6992438,
+    "seen": 1795893875.301671,
     "ast_hash": "918f6a93b05953131c6d686422d17bbb",
     "semantic_hash": "918f6a93b05953131c6d686422d17bbb"
   },
   "pesquisa/similares/sita.md": {
-    "mtime": 1795817370.4485288,
-    "seen": 1795820141.1134956,
+    "mtime": 1795893426.6992438,
+    "seen": 1795893875.3016717,
     "ast_hash": "5273b1dcfcf5124ece4ac09628002c9a",
     "semantic_hash": "5273b1dcfcf5124ece4ac09628002c9a"
   },
   "pesquisa/similares/veovo.md": {
-    "mtime": 1795817370.4485288,
-    "seen": 1795820141.1134963,
+    "mtime": 1795893426.6992438,
+    "seen": 1795893875.3016727,
     "ast_hash": "cddf5f320446fa7e01e531c35dd87140",
     "semantic_hash": "cddf5f320446fa7e01e531c35dd87140"
   },
   "pesquisa/topicos/a-cdm.md": {
-    "mtime": 1795817370.4485288,
-    "seen": 1795820141.113497,
+    "mtime": 1795893426.7007496,
+    "seen": 1795893875.3016734,
     "ast_hash": "e700f6c0dbb947a801d6fe328d4455e6",
     "semantic_hash": "e700f6c0dbb947a801d6fe328d4455e6"
   },
   "pesquisa/topicos/atividades-e-dependencias.md": {
-    "mtime": 1795817370.4485288,
-    "seen": 1795820141.1134982,
+    "mtime": 1795893426.7017577,
+    "seen": 1795893875.3016746,
     "ast_hash": "862b66dd2573bf4a00810e7046ac7114",
     "semantic_hash": "862b66dd2573bf4a00810e7046ac7114"
   },
   "pesquisa/topicos/caminho-critico.md": {
-    "mtime": 1795817370.4485288,
-    "seen": 1795820141.113499,
+    "mtime": 1795893426.7027576,
+    "seen": 1795893875.3016756,
     "ast_hash": "31532e0d432d84d8fa42501592324651",
     "semantic_hash": "31532e0d432d84d8fa42501592324651"
   },
   "pesquisa/topicos/codigos-de-atraso.md": {
-    "mtime": 1795817370.4485288,
-    "seen": 1795820141.1134996,
+    "mtime": 1795893426.7037692,
+    "seen": 1795893875.3016763,
     "ast_hash": "4251df13ba3b362dde12b68c2fb51a2a",
     "semantic_hash": "4251df13ba3b362dde12b68c2fb51a2a"
   },
   "pesquisa/topicos/marcos-e-horarios.md": {
-    "mtime": 1795817370.4485288,
-    "seen": 1795820141.1135006,
+    "mtime": 1795893426.7047637,
+    "seen": 1795893875.301677,
     "ast_hash": "c848ba01ce22ba7d647d932e16a156fb",
     "semantic_hash": "c848ba01ce22ba7d647d932e16a156fb"
   },
   "pesquisa/topicos/papeis-e-atores.md": {
-    "mtime": 1795817370.4485288,
-    "seen": 1795820141.1135018,
+    "mtime": 1795893426.7047637,
+    "seen": 1795893875.3016782,
     "ast_hash": "e64ee5e5b37b2a3882bae45286be3271",
     "semantic_hash": "e64ee5e5b37b2a3882bae45286be3271"
   },
   "pesquisa/topicos/previsibilidade-vs-velocidade.md": {
-    "mtime": 1795817370.4485288,
-    "seen": 1795820141.1135025,
+    "mtime": 1795893426.7057655,
+    "seen": 1795893875.301679,
     "ast_hash": "b6985cceb9369c5d665bfe57c87860ee",
     "semantic_hash": "b6985cceb9369c5d665bfe57c87860ee"
   },
   "pesquisa/topicos/referencias-iata.md": {
-    "mtime": 1795817370.455614,
-    "seen": 1795820141.1135035,
+    "mtime": 1795893426.7057655,
+    "seen": 1795893875.3016796,
     "ast_hash": "80cadd9f14a47e91c4b1d26c84b23edf",
     "semantic_hash": "80cadd9f14a47e91c4b1d26c84b23edf"
   },
   "pesquisa/topicos/tolerancias-e-indicadores.md": {
-    "mtime": 1795817370.457621,
-    "seen": 1795820141.113506,
+    "mtime": 1795893426.7077627,
+    "seen": 1795893875.3016822,
     "ast_hash": "d972e40bcca5383101c408c68e408b63",
     "semantic_hash": "d972e40bcca5383101c408c68e408b63"
   },
   "docs/adr/0010-administrador-usuario-e-equipe-do-operador.md": {
-    "mtime": 1795817369.8487968,
-    "seen": 1795820141.1134093,
+    "mtime": 1795893426.0709264,
+    "seen": 1795893875.301592,
     "ast_hash": "335e7fe3eddff9b2829a0ad8eff957b0",
     "semantic_hash": "335e7fe3eddff9b2829a0ad8eff957b0"
   },
   "especificacao/diagramas/04-bpmn-to-be.png": {
-    "mtime": 1795817370.0484545,
-    "seen": 1795820141.1135535,
+    "mtime": 1795893426.273974,
+    "seen": 1795893875.301733,
     "ast_hash": "1ad9379ca8248a239bd75807493a1a60",
     "semantic_hash": "1ad9379ca8248a239bd75807493a1a60"
   },
   "docs/adr/0011-minimo-por-integrante-e-numeracao-provisoria.md": {
-    "mtime": 1795817369.8487968,
-    "seen": 1795820141.1134102,
+    "mtime": 1795893426.0709264,
+    "seen": 1795893875.301593,
     "ast_hash": "88ca60db1e235c8288399082fca07723",
     "semantic_hash": "88ca60db1e235c8288399082fca07723"
   },
   "scripts/gerar_matriz_rastreabilidade.py": {
-    "mtime": 1795817370.4611485,
-    "seen": 1795820141.1133795,
+    "mtime": 1795893426.712794,
+    "seen": 1795893875.3015637,
     "ast_hash": "642c8174249dc728702383ec5512d5a7",
     "semantic_hash": "642c8174249dc728702383ec5512d5a7"
   },
   "docs/adr/0012-matriz-de-rastreabilidade.md": {
-    "mtime": 1795817369.8487968,
-    "seen": 1795820141.1134112,
+    "mtime": 1795893426.0719318,
+    "seen": 1795893875.301594,
     "ast_hash": "1069abd285a7dbffaa00e1f3891ebfc2",
     "semantic_hash": "1069abd285a7dbffaa00e1f3891ebfc2"
   },
   "especificacao/apendice-a-matriz-de-rastreabilidade.md": {
-    "mtime": 1795817370.0234299,
-    "seen": 1795820141.1134818,
-    "ast_hash": "36f96b0b17220362144cd20d74d15f0f",
-    "semantic_hash": "36f96b0b17220362144cd20d74d15f0f"
+    "mtime": 1795893426.2492836,
+    "seen": 1795893875.3016589,
+    "ast_hash": "e1ccfcab764b3a3da9c9f9f151d80de8",
+    "semantic_hash": "e1ccfcab764b3a3da9c9f9f151d80de8"
   },
   "docs/adr/0013-chegada-registrada-pelo-operador.md": {
-    "mtime": 1795817369.8487968,
-    "seen": 1795820141.1134121,
+    "mtime": 1795893426.0719318,
+    "seen": 1795893875.3015952,
     "ast_hash": "8a8b71aeb1c01bb3852daf5e39ce0148",
     "semantic_hash": "8a8b71aeb1c01bb3852daf5e39ce0148"
   },
   "docs/adr/0014-servicos-sob-demanda.md": {
-    "mtime": 1795817369.8487968,
-    "seen": 1795820141.113413,
+    "mtime": 1795893426.0719318,
+    "seen": 1795893875.3015964,
     "ast_hash": "a021f6cd395d63805a8634203d2840e2",
     "semantic_hash": "a021f6cd395d63805a8634203d2840e2"
   },
   "pesquisa/topicos/servicos-sob-demanda.md": {
-    "mtime": 1795817370.455614,
-    "seen": 1795820141.1135054,
+    "mtime": 1795893426.7067623,
+    "seen": 1795893875.3016815,
     "ast_hash": "88000ae2afedae937af50e73466782bd",
     "semantic_hash": "88000ae2afedae937af50e73466782bd"
   },
   "especificacao/10-especificacoes-de-caso-de-uso/prototipos/uc-b1-detalhe-da-tarefa.png": {
-    "mtime": 1795817369.931785,
-    "seen": 1795820141.1135204,
+    "mtime": 1795893426.1581285,
+    "seen": 1795893875.3016958,
     "ast_hash": "50d376ead05df1109ecae2ecab531266",
     "semantic_hash": "50d376ead05df1109ecae2ecab531266"
   },
   "especificacao/10-especificacoes-de-caso-de-uso/prototipos/uc-b1-lista-de-tarefas.png": {
-    "mtime": 1795817369.9327898,
-    "seen": 1795820141.1135213,
+    "mtime": 1795893426.1600776,
+    "seen": 1795893875.3016968,
     "ast_hash": "4ce2c4332326ed86040bdcaf45da4a4e",
     "semantic_hash": "4ce2c4332326ed86040bdcaf45da4a4e"
   },
   "especificacao/10-especificacoes-de-caso-de-uso/prototipos/uc-b2-iniciar-tarefa.png": {
-    "mtime": 1795817369.9334426,
-    "seen": 1795820141.1135228,
+    "mtime": 1795893426.1600776,
+    "seen": 1795893875.3016975,
     "ast_hash": "d4ef158c0e4b42bc63baf4f14d017a46",
     "semantic_hash": "d4ef158c0e4b42bc63baf4f14d017a46"
   },
   "especificacao/10-especificacoes-de-caso-de-uso/prototipos/uc-b3-concluir-tarefa.png": {
-    "mtime": 1795817369.9334426,
-    "seen": 1795820141.1135235,
+    "mtime": 1795893426.1615832,
+    "seen": 1795893875.3016982,
     "ast_hash": "832fc3cedf5c14e8cbd4a6b44dff782c",
     "semantic_hash": "832fc3cedf5c14e8cbd4a6b44dff782c"
   },
   "especificacao/10-especificacoes-de-caso-de-uso/prototipos/uc-b4-pausar-tarefa.png": {
-    "mtime": 1795817369.9359672,
-    "seen": 1795820141.1135244,
+    "mtime": 1795893426.1631176,
+    "seen": 1795893875.3016992,
     "ast_hash": "b0307be7c100110e87b1562e63e66dd3",
     "semantic_hash": "b0307be7c100110e87b1562e63e66dd3"
   },
   "especificacao/10-especificacoes-de-caso-de-uso/prototipos/uc-b4-retomar-tarefa.png": {
-    "mtime": 1795817369.9374952,
-    "seen": 1795820141.1135254,
+    "mtime": 1795893426.164126,
+    "seen": 1795893875.3017,
     "ast_hash": "94be34ace7ffa379ef8e6cef792d8a43",
     "semantic_hash": "94be34ace7ffa379ef8e6cef792d8a43"
   },
   "especificacao/10-especificacoes-de-caso-de-uso/prototipos/uc-b5-nao-aplicavel.png": {
-    "mtime": 1795817369.9380023,
-    "seen": 1795820141.1135263,
+    "mtime": 1795893426.164126,
+    "seen": 1795893875.301701,
     "ast_hash": "1ec424bab15dc9975d411ddc6c6b5a62",
     "semantic_hash": "1ec424bab15dc9975d411ddc6c6b5a62"
   },
   "especificacao/10-especificacoes-de-caso-de-uso/prototipos/uc-b6-leitura-qr-code.png": {
-    "mtime": 1795817369.9380023,
-    "seen": 1795820141.1135273,
+    "mtime": 1795893426.1651244,
+    "seen": 1795893875.3017018,
     "ast_hash": "49c59b3295118476d251c5d988f472e8",
     "semantic_hash": "49c59b3295118476d251c5d988f472e8"
   },
   "especificacao/10-especificacoes-de-caso-de-uso/prototipos/uc-b6-pontos-da-tarefa.png": {
-    "mtime": 1795817369.9401495,
-    "seen": 1795820141.113528,
+    "mtime": 1795893426.1661277,
+    "seen": 1795893875.3017027,
     "ast_hash": "db26389416c049fe33c27e9f85844583",
     "semantic_hash": "db26389416c049fe33c27e9f85844583"
   },
   "especificacao/10-especificacoes-de-caso-de-uso/prototipos/uc-b7-marcos-do-turnaround.png": {
-    "mtime": 1795817369.9410582,
-    "seen": 1795820141.1135292,
+    "mtime": 1795893426.16814,
+    "seen": 1795893875.3017035,
     "ast_hash": "932df79b1e1ac1edf9e2ee207d01df4f",
     "semantic_hash": "932df79b1e1ac1edf9e2ee207d01df4f"
   },
   "especificacao/10-especificacoes-de-caso-de-uso/prototipos/uc-b8-propagacao-de-estado.png": {
-    "mtime": 1795817369.9435632,
-    "seen": 1795820141.11353,
+    "mtime": 1795893426.170125,
+    "seen": 1795893875.3017042,
     "ast_hash": "b54d1041576ebd025a82d296c44e6ccf",
     "semantic_hash": "b54d1041576ebd025a82d296c44e6ccf"
   },
   "especificacao/10-especificacoes-de-caso-de-uso/prototipos/uc-d1-abrir-excecao.png": {
-    "mtime": 1795817369.9748,
-    "seen": 1795820141.113539,
+    "mtime": 1795893426.2015352,
+    "seen": 1795893875.3017187,
     "ast_hash": "71cbc1f036ef17653bf3fa91d73756c3",
     "semantic_hash": "71cbc1f036ef17653bf3fa91d73756c3"
   },
   "especificacao/10-especificacoes-de-caso-de-uso/prototipos/uc-d2-reatribuir-tarefa.png": {
-    "mtime": 1795817369.977944,
-    "seen": 1795820141.11354,
+    "mtime": 1795893426.2050886,
+    "seen": 1795893875.30172,
     "ast_hash": "fb3d40e59add3346f8d95411538e46d5",
     "semantic_hash": "fb3d40e59add3346f8d95411538e46d5"
   },
   "especificacao/10-especificacoes-de-caso-de-uso/prototipos/uc-d3-registrar-acao-do-alerta.png": {
-    "mtime": 1795817369.9809456,
-    "seen": 1795820141.1135406,
+    "mtime": 1795893426.2081025,
+    "seen": 1795893875.3017206,
     "ast_hash": "25eeacb23aa94feadc86df6f867f5b42",
     "semantic_hash": "25eeacb23aa94feadc86df6f867f5b42"
   },
   "especificacao/10-especificacoes-de-caso-de-uso/prototipos/uc-d5-encerrar-excecao.png": {
-    "mtime": 1795817369.9966426,
-    "seen": 1795820141.1135423,
+    "mtime": 1795893426.2252176,
+    "seen": 1795893875.3017223,
     "ast_hash": "c98d2d03271e06f5e26389ea4b57e80c",
     "semantic_hash": "c98d2d03271e06f5e26389ea4b57e80c"
   },
   "especificacao/10-especificacoes-de-caso-de-uso/prototipos/uc-d6-atualizar-tobt.png": {
-    "mtime": 1795817370.001192,
-    "seen": 1795820141.1135435,
+    "mtime": 1795893426.2292135,
+    "seen": 1795893875.3017232,
     "ast_hash": "f00da6ec4788e7216728070deebb3dee",
     "semantic_hash": "f00da6ec4788e7216728070deebb3dee"
   },
   "especificacao/10-especificacoes-de-caso-de-uso/prototipos/uc-d7-acionar-servico-sob-demanda.png": {
-    "mtime": 1795817370.004541,
-    "seen": 1795820141.1135442,
+    "mtime": 1795893426.2317367,
+    "seen": 1795893875.301724,
     "ast_hash": "76ea4f4b6c4f2acfc66a9fa3ffffdcb9",
     "semantic_hash": "76ea4f4b6c4f2acfc66a9fa3ffffdcb9"
   },
   "especificacao/10-especificacoes-de-caso-de-uso/prototipos/uc-d7-replanejar-tarefas.png": {
-    "mtime": 1795817370.0081246,
-    "seen": 1795820141.1135452,
+    "mtime": 1795893426.2352836,
+    "seen": 1795893875.3017247,
     "ast_hash": "3ebafc7c02f80fea6a9b6733b3f7e22e",
     "semantic_hash": "3ebafc7c02f80fea6a9b6733b3f7e22e"
   },
   "especificacao/10-especificacoes-de-caso-de-uso/prototipos/uc-d8-operadores-disponiveis.png": {
-    "mtime": 1795817370.0109324,
-    "seen": 1795820141.113546,
+    "mtime": 1795893426.238248,
+    "seen": 1795893875.3017256,
     "ast_hash": "5562596a8b648efda3c510c6ad233faa",
     "semantic_hash": "5562596a8b648efda3c510c6ad233faa"
   },
   "especificacao/10-especificacoes-de-caso-de-uso/prototipos/uc-d9-registrar-saida-da-posicao.png": {
-    "mtime": 1795817370.0120306,
-    "seen": 1795820141.113547,
+    "mtime": 1795893426.239249,
+    "seen": 1795893875.3017268,
     "ast_hash": "0d5a50eb0b5088ad5f43d19391a9e3ad",
     "semantic_hash": "0d5a50eb0b5088ad5f43d19391a9e3ad"
   },
   "especificacao/10-especificacoes-de-caso-de-uso/prototipos/uc-a1-autenticar-celular.png": {
-    "mtime": 1795817369.907116,
-    "seen": 1795820141.113507,
+    "mtime": 1795893426.133939,
+    "seen": 1795893875.3016832,
     "ast_hash": "2e9ef27bf10525dac2df4ab935f49e9d",
     "semantic_hash": "2e9ef27bf10525dac2df4ab935f49e9d"
   },
   "especificacao/10-especificacoes-de-caso-de-uso/prototipos/uc-a1-autenticar-web.png": {
-    "mtime": 1795817369.907116,
-    "seen": 1795820141.1135077,
+    "mtime": 1795893426.1359375,
+    "seen": 1795893875.301684,
     "ast_hash": "c58c19c2270916623ca75e2907b64849",
     "semantic_hash": "c58c19c2270916623ca75e2907b64849"
   },
   "especificacao/10-especificacoes-de-caso-de-uso/prototipos/uc-a10-atualizar-previsao.png": {
-    "mtime": 1795817369.9114017,
-    "seen": 1795820141.113509,
+    "mtime": 1795893426.1384478,
+    "seen": 1795893875.301685,
     "ast_hash": "897406621e7c47f7e789ca65f116fe0c",
     "semantic_hash": "897406621e7c47f7e789ca65f116fe0c"
   },
   "especificacao/10-especificacoes-de-caso-de-uso/prototipos/uc-a11-politica-de-abastecimento.png": {
-    "mtime": 1795817369.9114017,
-    "seen": 1795820141.1135097,
+    "mtime": 1795893426.1394486,
+    "seen": 1795893875.301686,
     "ast_hash": "4c46c4ecca37068a77af8bada7e5d29a",
     "semantic_hash": "4c46c4ecca37068a77af8bada7e5d29a"
   },
   "especificacao/10-especificacoes-de-caso-de-uso/prototipos/uc-a12-registrar-chegada.png": {
-    "mtime": 1795817369.9114017,
-    "seen": 1795820141.1135108,
+    "mtime": 1795893426.1404476,
+    "seen": 1795893875.3016868,
     "ast_hash": "42f7f089a0e0103d6ac509f17cca3e41",
     "semantic_hash": "42f7f089a0e0103d6ac509f17cca3e41"
   },
   "especificacao/10-especificacoes-de-caso-de-uso/prototipos/uc-a13-corrigir-chegada.png": {
-    "mtime": 1795817369.9162366,
-    "seen": 1795820141.113512,
+    "mtime": 1795893426.1419516,
+    "seen": 1795893875.3016877,
     "ast_hash": "0876c1f7557ce8e1f725f62077f2173e",
     "semantic_hash": "0876c1f7557ce8e1f725f62077f2173e"
   },
   "especificacao/10-especificacoes-de-caso-de-uso/prototipos/uc-a2-gerenciar-usuarios.png": {
-    "mtime": 1795817369.9162366,
-    "seen": 1795820141.1135128,
+    "mtime": 1795893426.143957,
+    "seen": 1795893875.3016887,
     "ast_hash": "5b352efae451edad1d1a704e8470dac4",
     "semantic_hash": "5b352efae451edad1d1a704e8470dac4"
   },
   "especificacao/10-especificacoes-de-caso-de-uso/prototipos/uc-a3-abrir-turnaround.png": {
-    "mtime": 1795817369.9194481,
-    "seen": 1795820141.1135137,
+    "mtime": 1795893426.1449578,
+    "seen": 1795893875.3016894,
     "ast_hash": "f4968b0ba1a419fcc2d236b0f86cd770",
     "semantic_hash": "f4968b0ba1a419fcc2d236b0f86cd770"
   },
   "especificacao/10-especificacoes-de-caso-de-uso/prototipos/uc-a4-criar-modelo.png": {
-    "mtime": 1795817369.9208522,
-    "seen": 1795820141.1135147,
+    "mtime": 1795893426.1469567,
+    "seen": 1795893875.3016903,
     "ast_hash": "ac5b065f19077f4d5e62d8af20214ab9",
     "semantic_hash": "ac5b065f19077f4d5e62d8af20214ab9"
   },
   "especificacao/10-especificacoes-de-caso-de-uso/prototipos/uc-a5-confirmar-plano.png": {
-    "mtime": 1795817369.9208522,
-    "seen": 1795820141.1135159,
+    "mtime": 1795893426.1479566,
+    "seen": 1795893875.301691,
     "ast_hash": "03b52bbc610d90229e59a3e211b53c8f",
     "semantic_hash": "03b52bbc610d90229e59a3e211b53c8f"
   },
   "especificacao/10-especificacoes-de-caso-de-uso/prototipos/uc-a6-aplicar-modelo.png": {
-    "mtime": 1795817369.9244585,
-    "seen": 1795820141.1135168,
+    "mtime": 1795893426.149957,
+    "seen": 1795893875.3016922,
     "ast_hash": "f8f241893c2a4dc326f6a73a7ea8bc05",
     "semantic_hash": "f8f241893c2a4dc326f6a73a7ea8bc05"
   },
   "especificacao/10-especificacoes-de-caso-de-uso/prototipos/uc-a7-pontos-de-confirmacao.png": {
-    "mtime": 1795817369.9276319,
-    "seen": 1795820141.1135178,
+    "mtime": 1795893426.153073,
+    "seen": 1795893875.301693,
     "ast_hash": "723e3df10a8787645ba33a1c8ec5a8c7",
     "semantic_hash": "723e3df10a8787645ba33a1c8ec5a8c7"
   },
   "especificacao/10-especificacoes-de-caso-de-uso/prototipos/uc-a8-definir-dependencias.png": {
-    "mtime": 1795817369.9286404,
-    "seen": 1795820141.1135185,
+    "mtime": 1795893426.155079,
+    "seen": 1795893875.301694,
     "ast_hash": "513af8623a20c8524968425a4bfaf8e8",
     "semantic_hash": "513af8623a20c8524968425a4bfaf8e8"
   },
   "especificacao/10-especificacoes-de-caso-de-uso/prototipos/uc-a9-gerenciar-equipes.png": {
-    "mtime": 1795817369.9286404,
-    "seen": 1795820141.1135197,
+    "mtime": 1795893426.1571162,
+    "seen": 1795893875.3016946,
     "ast_hash": "67789d6d4eb59ead30c9d8eb78505272",
     "semantic_hash": "67789d6d4eb59ead30c9d8eb78505272"
   },
   "especificacao/10-especificacoes-de-caso-de-uso/prototipos/uc-c1-painel-de-turnarounds.png": {
-    "mtime": 1795817369.944828,
-    "seen": 1795820141.1135309,
+    "mtime": 1795893426.1716585,
+    "seen": 1795893875.3017051,
     "ast_hash": "7c8a9c4346ab5c512bce4e6f2a6a5c06",
     "semantic_hash": "7c8a9c4346ab5c512bce4e6f2a6a5c06"
   },
   "especificacao/10-especificacoes-de-caso-de-uso/prototipos/uc-c2-linha-do-tempo.png": {
-    "mtime": 1795817369.9588382,
-    "seen": 1795820141.113533,
+    "mtime": 1795893426.1863174,
+    "seen": 1795893875.3017123,
     "ast_hash": "c7e27f697d68e4d6028c498e21609fc3",
     "semantic_hash": "c7e27f697d68e4d6028c498e21609fc3"
   },
   "especificacao/10-especificacoes-de-caso-de-uso/prototipos/uc-c3-recalculo-e-caminho-critico.png": {
-    "mtime": 1795817369.95984,
-    "seen": 1795820141.1135337,
+    "mtime": 1795893426.1883156,
+    "seen": 1795893875.3017137,
     "ast_hash": "c9b5ae01d4b567cced53272e93f56c53",
     "semantic_hash": "c9b5ae01d4b567cced53272e93f56c53"
   },
   "especificacao/10-especificacoes-de-caso-de-uso/prototipos/uc-c4-alerta-emitido.png": {
-    "mtime": 1795817369.961639,
-    "seen": 1795820141.1135347,
+    "mtime": 1795893426.1903174,
+    "seen": 1795893875.3017144,
     "ast_hash": "6a2d637cb3945802edac05c01686989b",
     "semantic_hash": "6a2d637cb3945802edac05c01686989b"
   },
   "especificacao/10-especificacoes-de-caso-de-uso/prototipos/uc-c5-lista-de-alertas.png": {
-    "mtime": 1795817369.9661975,
-    "seen": 1795820141.1135366,
+    "mtime": 1795893426.194041,
+    "seen": 1795893875.3017166,
     "ast_hash": "a0266dff39d85022ae3650538134772d",
     "semantic_hash": "a0266dff39d85022ae3650538134772d"
   },
   "especificacao/10-especificacoes-de-caso-de-uso/prototipos/uc-c6-checagem-tobt-15.png": {
-    "mtime": 1795817369.9681988,
-    "seen": 1795820141.1135373,
+    "mtime": 1795893426.1960287,
+    "seen": 1795893875.3017173,
     "ast_hash": "210a7ae190dc6000869559f6288d66b7",
     "semantic_hash": "210a7ae190dc6000869559f6288d66b7"
   },
   "especificacao/10-especificacoes-de-caso-de-uso/prototipos/uc-c7-indicadores-de-aderencia.png": {
-    "mtime": 1795817369.9709873,
-    "seen": 1795820141.1135383,
+    "mtime": 1795893426.1990232,
+    "seen": 1795893875.301718,
     "ast_hash": "d1bdc30147839910568ddd0881270404",
     "semantic_hash": "d1bdc30147839910568ddd0881270404"
   },
   "scripts/gerar_docx.py": {
-    "mtime": 1795817370.4611485,
-    "seen": 1795820141.1133785,
+    "mtime": 1795893426.7117944,
+    "seen": 1795893875.3015625,
     "ast_hash": "b89571af161c5200a38fd522a954bf1d",
     "semantic_hash": "b89571af161c5200a38fd522a954bf1d"
   },
   "scripts/gerar_pdf_conferencia.py": {
-    "mtime": 1795817370.4633932,
-    "seen": 1795820141.113382,
+    "mtime": 1795893426.714301,
+    "seen": 1795893875.3015661,
     "ast_hash": "3a779fba8b4ead802fa68358f0ea4c3c",
     "semantic_hash": "3a779fba8b4ead802fa68358f0ea4c3c"
   },
   "scripts/renumerar_ids.py": {
-    "mtime": 1795817370.46605,
-    "seen": 1795820141.1133885,
+    "mtime": 1795893426.7163064,
+    "seen": 1795893875.3015726,
     "ast_hash": "96172123dda9ce3e200e0af002a720e8",
     "semantic_hash": "96172123dda9ce3e200e0af002a720e8"
   },
   "scripts/verificar_revisao.py": {
-    "mtime": 1795817370.46605,
-    "seen": 1795820141.113392,
+    "mtime": 1795893426.7183084,
+    "seen": 1795893875.3015754,
     "ast_hash": "140784dc31c1bf8df6378edf34ef8be9",
     "semantic_hash": "140784dc31c1bf8df6378edf34ef8be9"
   },
   "entregas/ra1-item-10-verificacao.md": {
-    "mtime": 1795817369.886303,
-    "seen": 1795820141.1134307,
+    "mtime": 1795893426.1118443,
+    "seen": 1795893875.3016138,
     "ast_hash": "ac7385db9dcdfece74a5ceb84d80993e",
     "semantic_hash": "ac7385db9dcdfece74a5ceb84d80993e"
   },
   "entregas/ra1-renumeracao.md": {
-    "mtime": 1795817369.886303,
-    "seen": 1795820141.1134315,
+    "mtime": 1795893426.1118443,
+    "seen": 1795893875.3016145,
     "ast_hash": "de1e98f342d262f4ca7c7bfab963cfc6",
     "semantic_hash": "de1e98f342d262f4ca7c7bfab963cfc6"
   },
   "entregas/ra1-t11-verificacao.md": {
-    "mtime": 1795817369.886303,
-    "seen": 1795820141.1134326,
+    "mtime": 1795893426.1133833,
+    "seen": 1795893875.3016157,
     "ast_hash": "d0847fed4d3034182b2d1f1f7dc018f5",
     "semantic_hash": "d0847fed4d3034182b2d1f1f7dc018f5"
   },
   "entregas/ra1-t12-verificacao.md": {
-    "mtime": 1795817369.886303,
-    "seen": 1795820141.1134336,
+    "mtime": 1795893426.1133833,
+    "seen": 1795893875.3016164,
     "ast_hash": "174b061465a103118ac8e22e091cae4c",
     "semantic_hash": "174b061465a103118ac8e22e091cae4c"
   },
   "especificacao/00-declaracao-de-uso-de-ia.md": {
-    "mtime": 1795817369.8905945,
-    "seen": 1795820141.1134372,
+    "mtime": 1795893426.1153884,
+    "seen": 1795893875.3016198,
     "ast_hash": "627bd3f86a122709e1b5144701f70f05",
     "semantic_hash": "627bd3f86a122709e1b5144701f70f05"
   },
   "especificacao/10-especificacoes-de-caso-de-uso/prototipos/uc-c2-linha-do-tempo-v2.png": {
-    "mtime": 1795817369.9568326,
-    "seen": 1795820141.1135318,
+    "mtime": 1795893426.1833172,
+    "seen": 1795893875.3017116,
     "ast_hash": "b52eedcd473ae3363bf384287530bd50",
     "semantic_hash": "b52eedcd473ae3363bf384287530bd50"
   },
   "especificacao/10-especificacoes-de-caso-de-uso/prototipos/uc-d4-confirmar-prontidao-v2.png": {
-    "mtime": 1795817369.9817786,
-    "seen": 1795820141.1135416,
+    "mtime": 1795893426.2216976,
+    "seen": 1795893875.3017213,
     "ast_hash": "66b2b1e9a689a2a2415b1b499c21ba96",
     "semantic_hash": "66b2b1e9a689a2a2415b1b499c21ba96"
   },
   "especificacao/diagramas/09-casos-de-uso.png": {
-    "mtime": 1795817370.0632133,
-    "seen": 1795820141.1135545,
+    "mtime": 1795893426.2929256,
+    "seen": 1795893875.301734,
     "ast_hash": "6f6bbbfb1b75b9a92cd18d010e809c2f",
     "semantic_hash": "6f6bbbfb1b75b9a92cd18d010e809c2f"
   },
   "especificacao/diagramas/11-atividades-paralelas.png": {
-    "mtime": 1795817370.0757556,
-    "seen": 1795820141.1135554,
+    "mtime": 1795893426.3014388,
+    "seen": 1795893875.301735,
     "ast_hash": "b0c7daea7116edb50d34ef54808a5871",
     "semantic_hash": "b0c7daea7116edb50d34ef54808a5871"
   },
   "especificacao/diagramas/11-atividades.png": {
-    "mtime": 1795817370.0862336,
-    "seen": 1795820141.1135561,
-    "ast_hash": "4352226ac85c159bb97338f59deda61f",
-    "semantic_hash": "4352226ac85c159bb97338f59deda61f"
+    "mtime": 1795893426.3150024,
+    "seen": 1795893875.3017356,
+    "ast_hash": "57aab300466cc047c40e3447c92193bd",
+    "semantic_hash": "57aab300466cc047c40e3447c92193bd"
   },
   "especificacao/diagramas/11-monitoramento.png": {
-    "mtime": 1795817370.0999458,
-    "seen": 1795820141.113557,
+    "mtime": 1795893426.3260198,
+    "seen": 1795893875.3017366,
     "ast_hash": "8200b9fb6de8031d32098dc5753f5b79",
     "semantic_hash": "8200b9fb6de8031d32098dc5753f5b79"
   },
   "especificacao/diagramas/11-registro-tarefa.png": {
-    "mtime": 1795817370.111276,
-    "seen": 1795820141.113558,
+    "mtime": 1795893426.3350391,
+    "seen": 1795893875.3017375,
     "ast_hash": "929bfca5298c597fe692f727d310b1c6",
     "semantic_hash": "929bfca5298c597fe692f727d310b1c6"
   },
   "scripts/exportar_drawio.py": {
-    "mtime": 1795817370.4596422,
-    "seen": 1795820141.1133757,
+    "mtime": 1795893426.710787,
+    "seen": 1795893875.3015604,
     "ast_hash": "d9f27247db7c4847969859f2898dfdd6",
     "semantic_hash": "d9f27247db7c4847969859f2898dfdd6"
   },
   "scripts/exportar_bpmn.mjs": {
-    "mtime": 1795817370.4596422,
-    "seen": 1795820141.1133738,
+    "mtime": 1795893426.710787,
+    "seen": 1795893875.301559,
     "ast_hash": "75bec89994ba2a8c6cdc44f1701cad22",
     "semantic_hash": "75bec89994ba2a8c6cdc44f1701cad22"
   },
   "scripts/package.json": {
-    "mtime": 1795817370.4640436,
-    "seen": 1795820141.1133876,
+    "mtime": 1795893426.7163064,
+    "seen": 1795893875.301571,
     "ast_hash": "06b5e08d7c80681ef4126459a6c9027e",
     "semantic_hash": "06b5e08d7c80681ef4126459a6c9027e"
   },
   "scripts/verificar_bpmn.py": {
-    "mtime": 1795817370.46605,
-    "seen": 1795820141.1133897,
+    "mtime": 1795893426.7173066,
+    "seen": 1795893875.3015735,
     "ast_hash": "d91acbe480924d591831d5c61acb0dd5",
     "semantic_hash": "d91acbe480924d591831d5c61acb0dd5"
   },
   "especificacao/diagramas/04-bpmn-to-be-alerta.png": {
-    "mtime": 1795817370.0259414,
-    "seen": 1795820141.1135478,
+    "mtime": 1795893426.2527983,
+    "seen": 1795893875.3017275,
     "ast_hash": "e3a5ed40957ba6c680a04a2a87c30043",
     "semantic_hash": "e3a5ed40957ba6c680a04a2a87c30043"
   },
   "especificacao/diagramas/04-bpmn-to-be-geral.png": {
-    "mtime": 1795817370.035461,
-    "seen": 1795820141.1135488,
+    "mtime": 1795893426.2607987,
+    "seen": 1795893875.3017285,
     "ast_hash": "62ac7cd1ca3eed8b4ea2b77532d4feee",
     "semantic_hash": "62ac7cd1ca3eed8b4ea2b77532d4feee"
   },
   "especificacao/diagramas/04-bpmn-to-be-monitoramento.png": {
-    "mtime": 1795817370.0383186,
-    "seen": 1795820141.1135497,
+    "mtime": 1795893426.2628438,
+    "seen": 1795893875.3017294,
     "ast_hash": "b313878b0bd83a1ee425d0d43ab25681",
     "semantic_hash": "b313878b0bd83a1ee425d0d43ab25681"
   },
   "especificacao/diagramas/04-bpmn-to-be-previsao.png": {
-    "mtime": 1795817370.0383186,
-    "seen": 1795820141.113551,
+    "mtime": 1795893426.2648444,
+    "seen": 1795893875.3017306,
     "ast_hash": "e96155ee6c940b09a9c6c1f7e030f461",
     "semantic_hash": "e96155ee6c940b09a9c6c1f7e030f461"
   },
   "especificacao/diagramas/04-bpmn-to-be-tarefas-em-solo.png": {
-    "mtime": 1795817370.0423417,
-    "seen": 1795820141.1135516,
+    "mtime": 1795893426.2678537,
+    "seen": 1795893875.3017313,
     "ast_hash": "699e9dd4b358e4d1b569aeefcbc60955",
     "semantic_hash": "699e9dd4b358e4d1b569aeefcbc60955"
   },
   "especificacao/diagramas/04-bpmn-to-be-tobt-15.png": {
-    "mtime": 1795817370.043342,
-    "seen": 1795820141.1135526,
+    "mtime": 1795893426.2698472,
+    "seen": 1795893875.301732,
     "ast_hash": "eec8994c6a3ebd782e68e2f5f16a9e5d",
     "semantic_hash": "eec8994c6a3ebd782e68e2f5f16a9e5d"
   },
   "scripts/marcos_nos_diagramas.py": {
-    "mtime": 1795817370.4640436,
-    "seen": 1795820141.1133845,
-    "ast_hash": "8304b8c1a69292f412e6f1e3c5b91420",
-    "semantic_hash": "8304b8c1a69292f412e6f1e3c5b91420"
+    "mtime": 1795893426.714301,
+    "seen": 1795893875.301568,
+    "ast_hash": "5c504cfab101c49c420b6592649e2f8f",
+    "semantic_hash": "5c504cfab101c49c420b6592649e2f8f"
   },
   "scripts/medir_svg.mjs": {
-    "mtime": 1795817370.4640436,
-    "seen": 1795820141.1133864,
+    "mtime": 1795893426.715307,
+    "seen": 1795893875.3015697,
     "ast_hash": "6710e2c28c9f1aa0644d8f1577cacba3",
     "semantic_hash": "6710e2c28c9f1aa0644d8f1577cacba3"
   },
   "scripts/verificar_drawio.py": {
-    "mtime": 1795817370.46605,
-    "seen": 1795820141.1133912,
+    "mtime": 1795893426.7173066,
+    "seen": 1795893875.3015745,
     "ast_hash": "b8f49df3ec633b36ca5c115b953d54a6",
     "semantic_hash": "b8f49df3ec633b36ca5c115b953d54a6"
   },
   "docs/adr/0015-divisao-em-microsservicos.md": {
-    "mtime": 1795817369.8487968,
-    "seen": 1795820141.1134138,
+    "mtime": 1795893426.0731266,
+    "seen": 1795893875.301597,
     "ast_hash": "c6262ccb364e84e31a09b39a6c42adbd",
     "semantic_hash": "c6262ccb364e84e31a09b39a6c42adbd"
   },
   "docs/adr/0016-contrato-entre-os-servicos.md": {
-    "mtime": 1795817369.8487968,
-    "seen": 1795820141.113415,
+    "mtime": 1795893426.0741248,
+    "seen": 1795893875.3015983,
     "ast_hash": "26e49d110b8122e2d29c77d04fb8511b",
     "semantic_hash": "26e49d110b8122e2d29c77d04fb8511b"
   },
   "entregas/ra2-criterios-de-aceite.md": {
-    "mtime": 1795817369.886303,
-    "seen": 1795820141.1134355,
+    "mtime": 1795893426.114389,
+    "seen": 1795893875.3016179,
     "ast_hash": "5af132efaf1b9e29ecc54e6d3cf96a52",
     "semantic_hash": "5af132efaf1b9e29ecc54e6d3cf96a52"
   },
   "entregas/ra2-tarefas.md": {
-    "mtime": 1795817369.8905945,
-    "seen": 1795820141.1134365,
+    "mtime": 1795893426.1153884,
+    "seen": 1795893875.301619,
     "ast_hash": "77127401e8b056382a4ac42e014a052b",
     "semantic_hash": "77127401e8b056382a4ac42e014a052b"
   },
   "scripts/exportar_plantuml.py": {
-    "mtime": 1795817370.4611485,
-    "seen": 1795820141.1133773,
+    "mtime": 1795893426.7117944,
+    "seen": 1795893875.3015616,
     "ast_hash": "c383f35ff17da03da593f625d43e10a3",
     "semantic_hash": "c383f35ff17da03da593f625d43e10a3"
   },
   "scripts/verificar_sprints.py": {
-    "mtime": 1795817370.46605,
-    "seen": 1795820141.1133933,
+    "mtime": 1795893426.7193067,
+    "seen": 1795893875.3015761,
     "ast_hash": "74f133efd4dc255d405e251e2a34de2f",
     "semantic_hash": "74f133efd4dc255d405e251e2a34de2f"
   },
   ".github/workflows/release.yml": {
-    "mtime": 1795817369.8359983,
-    "seen": 1795820141.1133943,
+    "mtime": 1795893426.0594294,
+    "seen": 1795893875.3015773,
     "ast_hash": "4730edffb8c6b2e1290b36ac5f29d5dd",
     "semantic_hash": "4730edffb8c6b2e1290b36ac5f29d5dd"
   },
   "CHANGELOG.md": {
-    "mtime": 1795817369.8399184,
-    "seen": 1795820141.1133962,
-    "ast_hash": "a477f4c475cce33dd7c8fa4c1f94ea34",
-    "semantic_hash": "a477f4c475cce33dd7c8fa4c1f94ea34"
+    "mtime": 1795893426.0629299,
+    "seen": 1795893875.3015792,
+    "ast_hash": "35d4e735ed5e8a2c855637e88969e3c9",
+    "semantic_hash": "35d4e735ed5e8a2c855637e88969e3c9"
   },
   "docs/adr/0018-tecnologia-execucao-em-solo.md": {
-    "mtime": 1795817369.8526347,
-    "seen": 1795820141.1134167,
+    "mtime": 1795893426.0751245,
+    "seen": 1795893875.3016,
     "ast_hash": "44574b38524f8ccbba714672118e988e",
     "semantic_hash": "44574b38524f8ccbba714672118e988e"
   },
   "docs/adr/0020-tecnologia-excecoes-e-liberacao.md": {
-    "mtime": 1795817369.8526347,
-    "seen": 1795820141.1134186,
+    "mtime": 1795893426.0761256,
+    "seen": 1795893875.301602,
     "ast_hash": "95edde670f661716be08bd43a1e83315",
     "semantic_hash": "95edde670f661716be08bd43a1e83315"
   },
   "docs/adr/0021-matriz-de-rastreabilidade-estendida.md": {
-    "mtime": 1795817369.8526347,
-    "seen": 1795820141.1134195,
+    "mtime": 1795893426.077134,
+    "seen": 1795893875.3016028,
     "ast_hash": "9a121c488444ef5da2b006ad40f7732b",
     "semantic_hash": "9a121c488444ef5da2b006ad40f7732b"
   },
   "docs/adr/0022-ids-provisorios-dos-casos-de-teste.md": {
-    "mtime": 1795817369.8526347,
-    "seen": 1795820141.113421,
+    "mtime": 1795893426.077134,
+    "seen": 1795893875.3016036,
     "ast_hash": "8eeb046ad62f2690e27ef2132d9c262e",
     "semantic_hash": "8eeb046ad62f2690e27ef2132d9c262e"
   },
   "especificacao/12-modelo-de-dados.md": {
-    "mtime": 1795817370.0139067,
-    "seen": 1795820141.1134706,
-    "ast_hash": "1d04046205589a3a57668b209ecafd80",
-    "semantic_hash": "1d04046205589a3a57668b209ecafd80"
+    "mtime": 1795893426.240756,
+    "seen": 1795893875.3016477,
+    "ast_hash": "6a09e00d529ee2d772a1f7598a9cb59f",
+    "semantic_hash": "6a09e00d529ee2d772a1f7598a9cb59f"
   },
   "especificacao/13-diagrama-de-classes.md": {
-    "mtime": 1795817370.015206,
-    "seen": 1795820141.1134713,
-    "ast_hash": "12904aafe716f05ffd5f8b5e6927912e",
-    "semantic_hash": "12904aafe716f05ffd5f8b5e6927912e"
+    "mtime": 1795893426.2417717,
+    "seen": 1795893875.3016484,
+    "ast_hash": "474d7576ef814a2123d0ee3d3bcc1052",
+    "semantic_hash": "474d7576ef814a2123d0ee3d3bcc1052"
   },
   "especificacao/14-diagramas-de-sequencia/00-item.md": {
-    "mtime": 1795817370.015206,
-    "seen": 1795820141.1134725,
-    "ast_hash": "e254e9c3a655ec5cddb6a9a1e3737338",
-    "semantic_hash": "e254e9c3a655ec5cddb6a9a1e3737338"
+    "mtime": 1795893426.2417717,
+    "seen": 1795893875.3016493,
+    "ast_hash": "e4e4a1867ed34a18579d0b7889d540d8",
+    "semantic_hash": "e4e4a1867ed34a18579d0b7889d540d8"
   },
   "especificacao/14-diagramas-de-sequencia/area-a.md": {
-    "mtime": 1795817370.0164618,
-    "seen": 1795820141.1134732,
+    "mtime": 1795893426.242764,
+    "seen": 1795893875.3016503,
     "ast_hash": "0455a1dfae639f07c2fcbe91c83f3e82",
     "semantic_hash": "0455a1dfae639f07c2fcbe91c83f3e82"
   },
   "especificacao/14-diagramas-de-sequencia/area-b.md": {
-    "mtime": 1795817370.01746,
-    "seen": 1795820141.1134744,
+    "mtime": 1795893426.242764,
+    "seen": 1795893875.3016512,
     "ast_hash": "96be467c4d01eac1f6579abb861a5748",
     "semantic_hash": "96be467c4d01eac1f6579abb861a5748"
   },
   "especificacao/14-diagramas-de-sequencia/area-c.md": {
-    "mtime": 1795817370.01746,
-    "seen": 1795820141.1134756,
-    "ast_hash": "3bdc1b992edb3279c78b78bf8a993aa7",
-    "semantic_hash": "3bdc1b992edb3279c78b78bf8a993aa7"
+    "mtime": 1795893426.2442722,
+    "seen": 1795893875.3016522,
+    "ast_hash": "b4dca9a1f59e4acd6a97fe69fe8dc7bd",
+    "semantic_hash": "b4dca9a1f59e4acd6a97fe69fe8dc7bd"
   },
   "especificacao/14-diagramas-de-sequencia/area-d.md": {
-    "mtime": 1795817370.0184648,
-    "seen": 1795820141.1134763,
+    "mtime": 1795893426.2452815,
+    "seen": 1795893875.301653,
     "ast_hash": "378b69a007daceadb6e108fd7ff84bb0",
     "semantic_hash": "378b69a007daceadb6e108fd7ff84bb0"
   },
   "especificacao/15-casos-de-teste/00-item.md": {
-    "mtime": 1795817370.0196004,
-    "seen": 1795820141.1134772,
-    "ast_hash": "48b38e03b5e9810e55e979cb084e83cf",
-    "semantic_hash": "48b38e03b5e9810e55e979cb084e83cf"
+    "mtime": 1795893426.2452815,
+    "seen": 1795893875.301654,
+    "ast_hash": "16e09a8d1224eed95e3cd50b92453beb",
+    "semantic_hash": "16e09a8d1224eed95e3cd50b92453beb"
   },
   "especificacao/15-casos-de-teste/area-a.md": {
-    "mtime": 1795817370.0196004,
-    "seen": 1795820141.113478,
+    "mtime": 1795893426.246282,
+    "seen": 1795893875.3016548,
     "ast_hash": "37c5eca91249d63f315619cad48945dd",
     "semantic_hash": "37c5eca91249d63f315619cad48945dd"
   },
   "especificacao/15-casos-de-teste/area-b.md": {
-    "mtime": 1795817370.0216012,
-    "seen": 1795820141.113479,
+    "mtime": 1795893426.247285,
+    "seen": 1795893875.3016558,
     "ast_hash": "2f92c0d37aa0a30b8286d7ce7e8ff09c",
     "semantic_hash": "2f92c0d37aa0a30b8286d7ce7e8ff09c"
   },
   "especificacao/15-casos-de-teste/area-c.md": {
-    "mtime": 1795817370.0226014,
-    "seen": 1795820141.1134796,
-    "ast_hash": "f0be03ac09fae76dffe09f7c4c998056",
-    "semantic_hash": "f0be03ac09fae76dffe09f7c4c998056"
+    "mtime": 1795893426.2482824,
+    "seen": 1795893875.3016565,
+    "ast_hash": "32852becaa2a1e15f2c51f66ce934291",
+    "semantic_hash": "32852becaa2a1e15f2c51f66ce934291"
   },
   "especificacao/15-casos-de-teste/area-d.md": {
-    "mtime": 1795817370.0234299,
-    "seen": 1795820141.1134803,
+    "mtime": 1795893426.2492836,
+    "seen": 1795893875.3016577,
     "ast_hash": "5d33ad335a1e7328cf1c831cbf181efe",
     "semantic_hash": "5d33ad335a1e7328cf1c831cbf181efe"
   },
   "especificacao/apendice-b-dicionario-de-dados.md": {
-    "mtime": 1795817370.0234299,
-    "seen": 1795820141.1134825,
+    "mtime": 1795893426.2507894,
+    "seen": 1795893875.3016596,
     "ast_hash": "3c932c3d50cacba5771fae43eb0fc8c0",
     "semantic_hash": "3c932c3d50cacba5771fae43eb0fc8c0"
   },
   "pesquisa/topicos/service-blueprint.md": {
-    "mtime": 1795817370.455614,
-    "seen": 1795820141.1135042,
+    "mtime": 1795893426.7067623,
+    "seen": 1795893875.3016803,
     "ast_hash": "64178716951576dabda34914d1095105",
     "semantic_hash": "64178716951576dabda34914d1095105"
   },
   "especificacao/diagramas/14-sequencia-uc32.png": {
-    "mtime": 1795817370.3449073,
-    "seen": 1795820141.1135902,
+    "mtime": 1795893426.5879302,
+    "seen": 1795893875.3017836,
     "ast_hash": "3f53b224b917eefde39d15f7b30fe697",
     "semantic_hash": "3f53b224b917eefde39d15f7b30fe697"
   },
   "scripts/gerar_modelo_de_dados.py": {
-    "mtime": 1795817370.4611485,
-    "seen": 1795820141.1133807,
+    "mtime": 1795893426.712794,
+    "seen": 1795893875.301565,
     "ast_hash": "b8768230a9f0056d321390216b0e1c8b",
     "semantic_hash": "b8768230a9f0056d321390216b0e1c8b"
   },
   "especificacao/diagramas/12-modelo-de-dados-cadastro.png": {
-    "mtime": 1795817370.1296055,
-    "seen": 1795820141.113559,
+    "mtime": 1795893426.353071,
+    "seen": 1795893875.3017385,
     "ast_hash": "48285f65a1b0b3b33fbcddc6a1ba8a7c",
     "semantic_hash": "48285f65a1b0b3b33fbcddc6a1ba8a7c"
   },
   "especificacao/diagramas/12-modelo-de-dados-excecoes.png": {
-    "mtime": 1795817370.1484494,
-    "seen": 1795820141.11356,
+    "mtime": 1795893426.366462,
+    "seen": 1795893875.3017392,
     "ast_hash": "72e81d63c4c42658246fe7c96ada82da",
     "semantic_hash": "72e81d63c4c42658246fe7c96ada82da"
   },
   "especificacao/diagramas/12-modelo-de-dados-execucao.png": {
-    "mtime": 1795817370.1625044,
-    "seen": 1795820141.113561,
+    "mtime": 1795893426.3810804,
+    "seen": 1795893875.3017402,
     "ast_hash": "25cd46223305b57a239366c59a99aa8d",
     "semantic_hash": "25cd46223305b57a239366c59a99aa8d"
   },
   "especificacao/diagramas/12-modelo-de-dados-monitoramento.png": {
-    "mtime": 1795817370.1920772,
-    "seen": 1795820141.1135619,
+    "mtime": 1795893426.3981314,
+    "seen": 1795893875.3017411,
     "ast_hash": "0ddefb1353289bc5f4ee2646ab3cada6",
     "semantic_hash": "0ddefb1353289bc5f4ee2646ab3cada6"
   },
   "especificacao/diagramas/12-modelo-de-dados-visao-geral.png": {
-    "mtime": 1795817370.1994963,
-    "seen": 1795820141.1135626,
+    "mtime": 1795893426.4071577,
+    "seen": 1795893875.301742,
     "ast_hash": "f4f60a40293f1dd19e6103e27dc3844b",
     "semantic_hash": "f4f60a40293f1dd19e6103e27dc3844b"
   },
   "docs/ideias.md": {
-    "mtime": 1795817369.857144,
-    "seen": 1795820141.113428,
+    "mtime": 1795893426.0806558,
+    "seen": 1795893875.3016107,
     "ast_hash": "6e7251d8bc61697db3de83a88c3ced12",
     "semantic_hash": "6e7251d8bc61697db3de83a88c3ced12"
   },
   "especificacao/apendice-c-blueprint-do-turnaround.md": {
-    "mtime": 1795817370.0259414,
-    "seen": 1795820141.1134834,
+    "mtime": 1795893426.2517972,
+    "seen": 1795893875.3016603,
     "ast_hash": "3fd2362a372c402ab1bee7d1d5ca73a3",
     "semantic_hash": "3fd2362a372c402ab1bee7d1d5ca73a3"
   },
   "especificacao/diagramas/apendice-c-blueprint.png": {
-    "mtime": 1795817370.3568914,
-    "seen": 1795820141.1135921,
+    "mtime": 1795893426.6014726,
+    "seen": 1795893875.3017986,
     "ast_hash": "1d60ede6d860533894fac2262f377af6",
     "semantic_hash": "1d60ede6d860533894fac2262f377af6"
   },
   "docs/adr/0017-tecnologia-cadastro-e-planejamento.md": {
-    "mtime": 1795817369.8487968,
-    "seen": 1795820141.1134157,
+    "mtime": 1795893426.0741248,
+    "seen": 1795893875.301599,
     "ast_hash": "85737a7e3ba5b8db62c515f64a6bb2f4",
     "semantic_hash": "85737a7e3ba5b8db62c515f64a6bb2f4"
   },
   "docs/adr/0019-tecnologia-monitoramento.md": {
-    "mtime": 1795817369.8526347,
-    "seen": 1795820141.1134176,
+    "mtime": 1795893426.0751245,
+    "seen": 1795893875.301601,
     "ast_hash": "50579e83305233ff0ccc90f237a4763b",
     "semantic_hash": "50579e83305233ff0ccc90f237a4763b"
   },
   "docs/adr/0023-interfaces-da-porta-de-entrada-e-do-cadastro.md": {
-    "mtime": 1795817369.8553905,
-    "seen": 1795820141.113422,
+    "mtime": 1795893426.077134,
+    "seen": 1795893875.3016045,
     "ast_hash": "f8b53785f6f6045c35ae6533b42b84a7",
     "semantic_hash": "f8b53785f6f6045c35ae6533b42b84a7"
   },
   "scripts/conferir_classes.py": {
-    "mtime": 1795817370.457621,
-    "seen": 1795820141.1133687,
+    "mtime": 1795893426.7092683,
+    "seen": 1795893875.3015554,
     "ast_hash": "f902da12592a486e6c57d15249dd523f",
     "semantic_hash": "f902da12592a486e6c57d15249dd523f"
   },
   "scripts/gerar_vistas_classes.py": {
-    "mtime": 1795817370.4640436,
-    "seen": 1795820141.1133835,
+    "mtime": 1795893426.714301,
+    "seen": 1795893875.301567,
     "ast_hash": "be6fe4f732394184fe167655e1ff3e00",
     "semantic_hash": "be6fe4f732394184fe167655e1ff3e00"
   },
   "scripts/medir_figuras_pdf.py": {
-    "mtime": 1795817370.4640436,
-    "seen": 1795820141.1133854,
+    "mtime": 1795893426.715307,
+    "seen": 1795893875.3015687,
     "ast_hash": "f40378cd0a08278a00087e4b984fbb1e",
     "semantic_hash": "f40378cd0a08278a00087e4b984fbb1e"
   },
   "especificacao/diagramas/13-classes-contrato.png": {
-    "mtime": 1795817370.2080708,
-    "seen": 1795820141.113564,
+    "mtime": 1795893426.41318,
+    "seen": 1795893875.3017428,
     "ast_hash": "f528b0258b7149fb5387ef7a32281577",
     "semantic_hash": "f528b0258b7149fb5387ef7a32281577"
   },
   "especificacao/diagramas/13-classes-negocio-cadastro.png": {
-    "mtime": 1795817370.2171493,
-    "seen": 1795820141.1135647,
+    "mtime": 1795893426.4217057,
+    "seen": 1795893875.301744,
     "ast_hash": "881f3a54b2fb402b5eabee49d34148ec",
     "semantic_hash": "881f3a54b2fb402b5eabee49d34148ec"
   },
   "especificacao/diagramas/13-classes-negocio-excecoes.png": {
-    "mtime": 1795817370.221166,
-    "seen": 1795820141.1135657,
+    "mtime": 1795893426.4252203,
+    "seen": 1795893875.301745,
     "ast_hash": "9c0b7f080e8d14d82bc2dd527aeb25ca",
     "semantic_hash": "9c0b7f080e8d14d82bc2dd527aeb25ca"
   },
   "especificacao/diagramas/13-classes-negocio-execucao.png": {
-    "mtime": 1795817370.2246816,
-    "seen": 1795820141.1135666,
+    "mtime": 1795893426.4282174,
+    "seen": 1795893875.301746,
     "ast_hash": "613690099d53abfa3c24d20200eb886a",
     "semantic_hash": "613690099d53abfa3c24d20200eb886a"
   },
   "especificacao/diagramas/13-classes-negocio-monitoramento.png": {
-    "mtime": 1795817370.2246816,
-    "seen": 1795820141.1135676,
-    "ast_hash": "6f97fde5392b152e59dd62d0eea0635a",
-    "semantic_hash": "6f97fde5392b152e59dd62d0eea0635a"
+    "mtime": 1795893426.4332435,
+    "seen": 1795893875.3017468,
+    "ast_hash": "a57c5e91d272b496dad8d8c2ca285eae",
+    "semantic_hash": "a57c5e91d272b496dad8d8c2ca285eae"
   },
   "especificacao/diagramas/13-classes-pedidos-pendentes.png": {
-    "mtime": 1795817370.231987,
-    "seen": 1795820141.1135685,
+    "mtime": 1795893426.4352496,
+    "seen": 1795893875.3017478,
     "ast_hash": "65da79ce7458391e4f3012fd0a5f3359",
     "semantic_hash": "65da79ce7458391e4f3012fd0a5f3359"
   },
   "especificacao/diagramas/13-classes-tecnica-acesso.png": {
-    "mtime": 1795817370.2371452,
-    "seen": 1795820141.1135697,
+    "mtime": 1795893426.440758,
+    "seen": 1795893875.3017488,
     "ast_hash": "4d807be08a05bd0f29c0680abc13e152",
     "semantic_hash": "4d807be08a05bd0f29c0680abc13e152"
   },
   "especificacao/diagramas/13-classes-tecnica-acompanhamento.png": {
-    "mtime": 1795817370.2436051,
-    "seen": 1795820141.1135712,
-    "ast_hash": "641779896a92615b63f9048e124c749d",
-    "semantic_hash": "641779896a92615b63f9048e124c749d"
+    "mtime": 1795893426.4476836,
+    "seen": 1795893875.3017495,
+    "ast_hash": "8fd90b215399756225145021b04544d4",
+    "semantic_hash": "8fd90b215399756225145021b04544d4"
   },
   "especificacao/diagramas/13-classes-tecnica-excecoes.png": {
-    "mtime": 1795817370.2484224,
-    "seen": 1795820141.113572,
+    "mtime": 1795893426.4542084,
+    "seen": 1795893875.3017504,
     "ast_hash": "70cf9c0a276322fbaa1d71b222ab7607",
     "semantic_hash": "70cf9c0a276322fbaa1d71b222ab7607"
   },
   "especificacao/diagramas/13-classes-tecnica-execucao.png": {
-    "mtime": 1795817370.2484224,
-    "seen": 1795820141.1135728,
+    "mtime": 1795893426.4592104,
+    "seen": 1795893875.3017516,
     "ast_hash": "3953e1dd7042793733f6d75270078296",
     "semantic_hash": "3953e1dd7042793733f6d75270078296"
   },
   "especificacao/diagramas/13-classes-tecnica-liberacao.png": {
-    "mtime": 1795817370.262033,
-    "seen": 1795820141.1135736,
+    "mtime": 1795893426.467751,
+    "seen": 1795893875.3017523,
     "ast_hash": "4e7c62440736215072e8a31c7532f38c",
     "semantic_hash": "4e7c62440736215072e8a31c7532f38c"
   },
   "especificacao/diagramas/13-classes-tecnica-marcos-propagacao.png": {
-    "mtime": 1795817370.2645612,
-    "seen": 1795820141.1135747,
+    "mtime": 1795893426.4712646,
+    "seen": 1795893875.301753,
     "ast_hash": "6631c1c3cb46cc905fd5db32a3878e97",
     "semantic_hash": "6631c1c3cb46cc905fd5db32a3878e97"
   },
   "especificacao/diagramas/13-classes-tecnica-planejamento.png": {
-    "mtime": 1795817370.2735054,
-    "seen": 1795820141.1135757,
+    "mtime": 1795893426.4783745,
+    "seen": 1795893875.301754,
     "ast_hash": "c8d1ad4cc91a2b7b521f69d4a441dcc9",
     "semantic_hash": "c8d1ad4cc91a2b7b521f69d4a441dcc9"
   },
   "especificacao/diagramas/13-classes-tecnica-reatribuicao-replanejamento.png": {
-    "mtime": 1795817370.2798634,
-    "seen": 1795820141.1135764,
+    "mtime": 1795893426.4849005,
+    "seen": 1795893875.3017552,
     "ast_hash": "1f8d9e6e81dd044ed1d86c0f651f30ed",
     "semantic_hash": "1f8d9e6e81dd044ed1d86c0f651f30ed"
   },
   "especificacao/diagramas/13-classes-tecnica-recalculo-alertas.png": {
-    "mtime": 1795817370.2818024,
-    "seen": 1795820141.1135778,
-    "ast_hash": "7870cb83af500c451f5e2125761d2375",
-    "semantic_hash": "7870cb83af500c451f5e2125761d2375"
+    "mtime": 1795893426.4888966,
+    "seen": 1795893875.3017561,
+    "ast_hash": "2c12ef5725c6d1a9218d517fc80c079c",
+    "semantic_hash": "2c12ef5725c6d1a9218d517fc80c079c"
   },
   "especificacao/diagramas/13-classes-visao-geral.png": {
-    "mtime": 1795817370.2818024,
-    "seen": 1795820141.1135786,
+    "mtime": 1795893426.4914036,
+    "seen": 1795893875.3017569,
     "ast_hash": "3a9831b1d35d24c78a2ac7239d812ff9",
     "semantic_hash": "3a9831b1d35d24c78a2ac7239d812ff9"
   },
   "especificacao/10-especificacoes-de-caso-de-uso/prototipos/uc-c5-lista-de-alertas-encerrados.png": {
-    "mtime": 1795817369.961639,
-    "seen": 1795820141.1135354,
+    "mtime": 1795893426.1913226,
+    "seen": 1795893875.3017154,
     "ast_hash": "f12c39e11ec51e524265b89b073caeec",
     "semantic_hash": "f12c39e11ec51e524265b89b073caeec"
   },
   "docs/adr/0024-canvas-de-design-como-fonte-das-telas.md": {
-    "mtime": 1795817369.8553905,
-    "seen": 1795820141.1134229,
-    "ast_hash": "99238311905b9c555a990036aae9fa15",
-    "semantic_hash": "99238311905b9c555a990036aae9fa15"
+    "mtime": 1795893426.07864,
+    "seen": 1795893875.3016055,
+    "ast_hash": "906f4cdf9b6ad1e969c3f3adb54c6b78",
+    "semantic_hash": "906f4cdf9b6ad1e969c3f3adb54c6b78"
   },
   "entregas/inventario-prototipos.md": {
-    "mtime": 1795817369.857144,
-    "seen": 1795820141.113429,
+    "mtime": 1795893426.08417,
+    "seen": 1795893875.3016121,
     "ast_hash": "85b755ac229de81159123852e61e6639",
     "semantic_hash": "85b755ac229de81159123852e61e6639"
   },
   "especificacao/diagramas/14-sequencia-uc12.png": {
-    "mtime": 1795817370.291498,
-    "seen": 1795820141.1135795,
+    "mtime": 1795893426.4989178,
+    "seen": 1795893875.301758,
     "ast_hash": "9ca7e9331dc156f08a04034557395802",
     "semantic_hash": "9ca7e9331dc156f08a04034557395802"
   },
   "especificacao/diagramas/14-sequencia-uc13.png": {
-    "mtime": 1795817370.2955084,
-    "seen": 1795820141.1135802,
+    "mtime": 1795893426.5042324,
+    "seen": 1795893875.301759,
     "ast_hash": "1b2db67dcf39d3c2efe350b663f2f2dc",
     "semantic_hash": "1b2db67dcf39d3c2efe350b663f2f2dc"
   },
   "especificacao/diagramas/14-sequencia-uc14.png": {
-    "mtime": 1795817370.3005254,
-    "seen": 1795820141.1135814,
+    "mtime": 1795893426.508739,
+    "seen": 1795893875.30176,
     "ast_hash": "5aaf224e1bf00fcc2b00dc0df351a86a",
     "semantic_hash": "5aaf224e1bf00fcc2b00dc0df351a86a"
   },
   "especificacao/diagramas/14-sequencia-uc15.png": {
-    "mtime": 1795817370.309033,
-    "seen": 1795820141.1135824,
+    "mtime": 1795893426.5159807,
+    "seen": 1795893875.301761,
     "ast_hash": "3cac8670b80cab8e6918b4d9a024e72f",
     "semantic_hash": "3cac8670b80cab8e6918b4d9a024e72f"
   },
   "especificacao/diagramas/14-sequencia-uc16.png": {
-    "mtime": 1795817370.3131938,
-    "seen": 1795820141.113583,
+    "mtime": 1795893426.5214844,
+    "seen": 1795893875.3017619,
     "ast_hash": "3e40f8e3ba0e69052fe564f6e57c4aa4",
     "semantic_hash": "3e40f8e3ba0e69052fe564f6e57c4aa4"
   },
   "especificacao/diagramas/14-sequencia-uc17.png": {
-    "mtime": 1795817370.3151293,
-    "seen": 1795820141.113584,
+    "mtime": 1795893426.527997,
+    "seen": 1795893875.3017626,
     "ast_hash": "2aed850b83a7af3bbb62f380c41d3037",
     "semantic_hash": "2aed850b83a7af3bbb62f380c41d3037"
   },
   "especificacao/diagramas/14-sequencia-uc17_001.png": {
-    "mtime": 1795817370.323105,
-    "seen": 1795820141.1135852,
+    "mtime": 1795893426.533012,
+    "seen": 1795893875.3017633,
     "ast_hash": "d01a4710c66d2299c8a81017f770a435",
     "semantic_hash": "d01a4710c66d2299c8a81017f770a435"
   },
   "especificacao/diagramas/14-sequencia-uc18.png": {
-    "mtime": 1795817370.3277023,
-    "seen": 1795820141.113586,
+    "mtime": 1795893426.5380201,
+    "seen": 1795893875.301764,
     "ast_hash": "51ce2b30481d61d51fa7120a7990e492",
     "semantic_hash": "51ce2b30481d61d51fa7120a7990e492"
   },
   "especificacao/diagramas/14-sequencia-uc19.png": {
-    "mtime": 1795817370.3318956,
-    "seen": 1795820141.113587,
+    "mtime": 1795893426.5430305,
+    "seen": 1795893875.3017652,
     "ast_hash": "a2ba27465daaf673de1f3344332c1188",
     "semantic_hash": "a2ba27465daaf673de1f3344332c1188"
   },
   "especificacao/diagramas/14-sequencia-uc20.png": {
-    "mtime": 1795817370.3324962,
-    "seen": 1795820141.1135879,
+    "mtime": 1795893426.5460382,
+    "seen": 1795893875.301766,
     "ast_hash": "af0939cdf1c8bb57b2ddf05716c6b8a2",
     "semantic_hash": "af0939cdf1c8bb57b2ddf05716c6b8a2"
   },
   "especificacao/diagramas/14-sequencia-uc21.png": {
-    "mtime": 1795817370.336859,
-    "seen": 1795820141.1135886,
+    "mtime": 1795893426.5495539,
+    "seen": 1795893875.3017669,
     "ast_hash": "c02bb14488f30164d446485f32ea6e6f",
     "semantic_hash": "c02bb14488f30164d446485f32ea6e6f"
   },
   "especificacao/diagramas/14-sequencia-uc21_001.png": {
-    "mtime": 1795817370.3417158,
-    "seen": 1795820141.1135895,
+    "mtime": 1795893426.552066,
+    "seen": 1795893875.3017676,
     "ast_hash": "d9c61c0eef397d695e1ef3dc56264a93",
     "semantic_hash": "d9c61c0eef397d695e1ef3dc56264a93"
   },
   "especificacao/diagramas/14-sequencia-uc37.png": {
-    "mtime": 1795817370.3488865,
-    "seen": 1795820141.1135912,
+    "mtime": 1795893426.5929375,
+    "seen": 1795893875.3017974,
     "ast_hash": "552f3b25532e0161fe4d022c45216ac6",
     "semantic_hash": "552f3b25532e0161fe4d022c45216ac6"
   },
   "docs/adr/0025-token-de-servico-entre-os-servicos.md": {
-    "mtime": 1795817369.8553905,
-    "seen": 1795820141.1134236,
+    "mtime": 1795893426.07864,
+    "seen": 1795893875.3016062,
     "ast_hash": "5d60b5cbe30425d10ffd531a29e4b0ec",
     "semantic_hash": "5d60b5cbe30425d10ffd531a29e4b0ec"
+  },
+  "scripts/conferir_casos_de_teste.py": {
+    "mtime": 1795893426.7077627,
+    "seen": 1795893875.3015506,
+    "ast_hash": "8215ee903d67a5f201406d49147114c5",
+    "semantic_hash": "8215ee903d67a5f201406d49147114c5"
+  },
+  "scripts/conferir_sequencia.py": {
+    "mtime": 1795893426.7092683,
+    "seen": 1795893875.3015575,
+    "ast_hash": "f1b90ca04511e4a9ed1c6c187644a447",
+    "semantic_hash": "f1b90ca04511e4a9ed1c6c187644a447"
+  },
+  "scripts/renumerar_casos_de_teste.py": {
+    "mtime": 1795893426.7163064,
+    "seen": 1795893875.3015716,
+    "ast_hash": "5cd19aeb2349c979dfff60298f62e727",
+    "semantic_hash": "5cd19aeb2349c979dfff60298f62e727"
+  },
+  "especificacao/diagramas/14-sequencia-uc22.png": {
+    "mtime": 1795893426.5540771,
+    "seen": 1795893875.3017685,
+    "ast_hash": "fe3ed9f4a879fb916a96523a95f79ff6",
+    "semantic_hash": "fe3ed9f4a879fb916a96523a95f79ff6"
+  },
+  "especificacao/diagramas/14-sequencia-uc23.png": {
+    "mtime": 1795893426.559078,
+    "seen": 1795893875.3017695,
+    "ast_hash": "636f5cf38cbb17dd158a9238f5e3a77a",
+    "semantic_hash": "636f5cf38cbb17dd158a9238f5e3a77a"
+  },
+  "especificacao/diagramas/14-sequencia-uc24.png": {
+    "mtime": 1795893426.5615842,
+    "seen": 1795893875.3017702,
+    "ast_hash": "db0ab9f14aa85706d9b0ca494cde204e",
+    "semantic_hash": "db0ab9f14aa85706d9b0ca494cde204e"
+  },
+  "especificacao/diagramas/14-sequencia-uc24_001.png": {
+    "mtime": 1795893426.5660992,
+    "seen": 1795893875.301771,
+    "ast_hash": "df3886a9e653b524dad204b74f0dbbca",
+    "semantic_hash": "df3886a9e653b524dad204b74f0dbbca"
+  },
+  "especificacao/diagramas/14-sequencia-uc25.png": {
+    "mtime": 1795893426.5690987,
+    "seen": 1795893875.3017719,
+    "ast_hash": "3a5562d771779ebd7f472b3abd485df3",
+    "semantic_hash": "3a5562d771779ebd7f472b3abd485df3"
+  },
+  "especificacao/diagramas/14-sequencia-uc25_001.png": {
+    "mtime": 1795893426.5716116,
+    "seen": 1795893875.3017728,
+    "ast_hash": "3bfa178343ccd0e0d6c437627017e6c0",
+    "semantic_hash": "3bfa178343ccd0e0d6c437627017e6c0"
+  },
+  "especificacao/diagramas/14-sequencia-uc26.png": {
+    "mtime": 1795893426.5751238,
+    "seen": 1795893875.3017735,
+    "ast_hash": "5ead388224ecd3be76008fc2e23fe50b",
+    "semantic_hash": "5ead388224ecd3be76008fc2e23fe50b"
+  },
+  "especificacao/diagramas/14-sequencia-uc27.png": {
+    "mtime": 1795893426.5806386,
+    "seen": 1795893875.3017821,
+    "ast_hash": "aceb6b281eef7fc5996542f005a6c4d5",
+    "semantic_hash": "aceb6b281eef7fc5996542f005a6c4d5"
+  },
+  "especificacao/diagramas/14-sequencia-uc28.png": {
+    "mtime": 1795893426.5849302,
+    "seen": 1795893875.3017828,
+    "ast_hash": "bc9439a3fffba2a497a53bb107a8ccc7",
+    "semantic_hash": "bc9439a3fffba2a497a53bb107a8ccc7"
   }
 }
