@@ -244,7 +244,7 @@ As tabelas abaixo são **geradas** pelo script `scripts/gerar_matriz_rastreabili
 | US023-CA2 | CT-C025, CT-C031 |
 | US023-CA3 | CT-C027 |
 | US023-CA4 | CT-C028 |
-| US024-CA1 | CT-C026 |
+| US024-CA1 | CT-C026, CT-C097 |
 | US024-CA2 | CT-C018, CT-C030, CT-C031 |
 | US024-CA3 | CT-C032 |
 | US025-CA1 | CT-C001, CT-C002, CT-C003, CT-C004, CT-C009, CT-C011 |
