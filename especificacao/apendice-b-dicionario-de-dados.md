@@ -219,12 +219,13 @@ Plano inicial do turnaround, 1:1 (RF-5, RF-6); nasce ao aplicar o modelo. RFs: R
 | `situacao` | `VARCHAR(30)` | — | Sim | Em edição, Confirmação pendente, Confirmado | Sem edição enquanto a confirmação está pendente (ADR-0023, ponto 5) |
 | `chave_confirmacao` | `CHAR(36)` | — | Não | UUID | Chave de idempotência do envio à Execução em Solo; a retomada reenvia com a mesma chave (ADR-0023, ponto 5) |
 | `envio_pendente` | `CLOB` | — | Não | Texto JSON | Conteúdo enviado; vira o plano com a resposta positiva e é descartado com a recusa (ADR-0023, ponto 5) |
+| `envio_pendente_em` | `TIMESTAMP WITH TIME ZONE` | — | Não | Data, hora e fuso | Horário em que o envio foi gravado como "Confirmação pendente"; a retomada a cada minuto só reenvia o plano com esse horário anterior ao tempo limite da chamada à Execução em Solo (ADR-0023, ponto 5; #307) |
 
 **Restrições:**
 
 - UNIQUE (turnaround_id)
 - CHECK: confirmado_em e confirmado_por_id juntos
-- CHECK: situacao = Confirmação pendente exige chave_confirmacao e envio_pendente
+- CHECK: situacao = Confirmação pendente exige chave_confirmacao, envio_pendente e envio_pendente_em
 
 ### B.1.13 `tarefa_plano`
 
