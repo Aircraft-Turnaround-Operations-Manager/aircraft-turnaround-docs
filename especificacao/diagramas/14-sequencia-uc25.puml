@@ -49,27 +49,27 @@ alt fluxo básico (RN3, viabilidade): alteração do EIBT ou do MTTT (UC10), abe
   alt ocorridoEm anterior ao previsao_ocorrido_em guardado (aviso fora de ordem; item 12, seção 12.5.2)
     CS --> CO : aviso ignorado, sem verificar a viabilidade
   else aviso mais novo
-  CS -> TR : salvar(turnaround)
-  activate TR
-  TR -> DB : UPDATE turnaround_monitorado SET eibt, mttt_min, previsao_ocorrido_em
-  TR --> CS : ok
-  deactivate TR
-  CS -> AS : verificarViabilidade(turnaroundId, momento)
-  activate AS
-  AS -> TR : buscarComTrava(turnaroundId)
-  activate TR
-  TR -> DB : SELECT turnaround_monitorado\n(trava já obtida pelo CopiaService, na mesma transação)
-  TR --> AS : AIBT, EIBT, MTTT e TOBT vigente
-  deactivate TR
-  alt US029-CA3: AIBT já registrado
-    AS --> CS : não verifica a viabilidade
-  else A5: EIBT + MTTT igual ou antes do TOBT vigente (ex.: 09:40 + 45 min = 10:25 ≤ 10:30)
-    AS --> CS : nenhum gatilho atendido; não emite alerta
-  else EIBT + MTTT depois do TOBT vigente (ex.: 10:40 + 40 min = 11:20 > 11:15)
-    ref over AS, N : Passos 3 a 5: emitir o alerta "Viabilidade" (abaixo)
-    AS --> CS : alerta emitido
-  end
-  deactivate AS
+    CS -> TR : salvar(turnaround)
+    activate TR
+    TR -> DB : UPDATE turnaround_monitorado SET eibt, mttt_min, previsao_ocorrido_em
+    TR --> CS : ok
+    deactivate TR
+    CS -> AS : verificarViabilidade(turnaroundId, momento)
+    activate AS
+    AS -> TR : buscarComTrava(turnaroundId)
+    activate TR
+    TR -> DB : SELECT turnaround_monitorado\n(trava já obtida pelo CopiaService, na mesma transação)
+    TR --> AS : AIBT, EIBT, MTTT e TOBT vigente
+    deactivate TR
+    alt US029-CA3: AIBT já registrado
+      AS --> CS : não verifica a viabilidade
+    else A5: EIBT + MTTT igual ou antes do TOBT vigente (ex.: 09:40 + 45 min = 10:25 ≤ 10:30)
+      AS --> CS : nenhum gatilho atendido; não emite alerta
+    else EIBT + MTTT depois do TOBT vigente (ex.: 10:40 + 40 min = 11:20 > 11:15)
+      ref over AS, N : Passos 3 a 5: emitir o alerta "Viabilidade" (abaixo)
+      AS --> CS : alerta emitido
+    end
+    deactivate AS
   end
   deactivate CS
   deactivate CO
