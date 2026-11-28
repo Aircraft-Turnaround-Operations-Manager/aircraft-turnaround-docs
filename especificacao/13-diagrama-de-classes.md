@@ -114,7 +114,7 @@ UC12 a UC19 e UC37. A `FilaRegistrosSemConexao` guarda no celular o registro e a
 
 ### 13.5.4 Motor de Eventos: marcos, propagação, recálculo e alertas
 
-UC20, UC21, UC24, UC25 e o aviso de checagem do UC27. O `AgendadorMinuto` roda em intervalo menor que 5 segundos: confere os gatilhos que dependem do horário a cada execução e recalcula na virada do minuto (RF-22). A cópia no Monitoramento segue a ordem dos avisos do item 12 (seção 12.4): o aviso de tarefa só é aplicado se a versão for maior que a guardada, e o plano não sobrescreve a tarefa que já recebeu aviso da Execução em Solo.
+UC20, UC21, UC24, UC25 e o aviso de checagem do UC27. O `AgendadorMinuto` roda em intervalo menor que 5 segundos: confere os gatilhos que dependem do horário a cada execução e recalcula na virada do minuto (RF-22). A cópia no Monitoramento segue a ordem dos avisos do item 12 (seção 12.5.2): o aviso de tarefa só é aplicado se a versão for maior que a guardada, e o plano não sobrescreve a tarefa que já recebeu aviso da Execução em Solo. O aviso que traz marco e estado com a mesma versão, a chegada e o encerramento, é aplicado por um método só, com uma conferência da versão (`CopiaService.aplicarChegada` e `aplicarEncerramento`).
 
 A primeira vista mostra a parte do Motor de Eventos na Execução em Solo, que grava os marcos e propaga o estado; a segunda, a parte no Monitoramento, que recebe os avisos, recalcula e emite os alertas.
 
