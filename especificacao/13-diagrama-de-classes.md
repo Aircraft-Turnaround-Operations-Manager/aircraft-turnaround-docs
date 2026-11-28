@@ -136,7 +136,7 @@ UC29, UC31, UC33 e UC34. A abertura e o encerramento da exceção são pedidos �
 
 ### 13.5.7 Reatribuição e replanejamento
 
-UC30, UC35 e UC36. A decisão é da Execução em Solo, que é a dona da tarefa; o Exceções e Liberação guarda o motivo e o autor. Todo pedido leva o horário da ação e a chave do registro (`reatribuicaoId`, `replanejamentoId`), que a Execução em Solo grava como causa na auditoria; depois de uma queda, `consultarPedido` diz se o pedido já foi aplicado, e o pedido pendente é concluído ou desfeito (ADR-0020). A lista de operadores vem com o nome, buscado no Cadastro na hora, e já ordenada (RF-43).
+UC30, UC35 e UC36. A decisão é da Execução em Solo, que é a dona da tarefa; o Exceções e Liberação guarda o motivo e o autor. Todo pedido leva o horário da ação e a chave do registro (`reatribuicaoId`, `replanejamentoId`), que a Execução em Solo grava como causa na auditoria; depois de uma queda, `consultarPedido` diz se o pedido já foi aplicado, e o pedido pendente é concluído ou desfeito (ADR-0020). Ao alterar a janela, a Execução em Solo grava também a duração planejada, que passa a ser o fim menos o início (`Tarefa.alterarJanela`; RF-42; UC35, RN3), e a envia no aviso `TarefaReplanejada` para a cópia do Monitoramento (#311). A lista de operadores vem com o nome, buscado no Cadastro na hora, e já ordenada (RF-43).
 
 ![Diagrama de classes — reatribuição e replanejamento](diagramas/13-classes-tecnica-reatribuicao-replanejamento.png)
 

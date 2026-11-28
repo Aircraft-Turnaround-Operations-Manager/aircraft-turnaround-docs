@@ -81,6 +81,7 @@ namespace execucao {
     - requisicaoId: UUID
   }
 
+  ' alterarJanela grava também duracaoPlanejadaMin = fim − início, que o recálculo soma (RF-42; UC35, RN3; #311).
   class Tarefa <<entity>> {
     - id: UUID
     - nome: String

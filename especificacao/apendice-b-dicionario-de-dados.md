@@ -417,7 +417,7 @@ Tarefa do turnaround em andamento: dona do estado e do responsável (ADR-0015); 
 | `tipo_atividade` | `VARCHAR(20)` | — | Sim | Mesmo domínio de `tarefa_modelo.tipo_atividade` (B.1.8) | Cópia |
 | `equipe_id` | `CHAR(36)` | — | Sim | Identificador de `equipe` (Cadastro e Planejamento), sem FK | — |
 | `responsavel_id` | `CHAR(36)` | — | Não | Identificador de `usuario` (Cadastro e Planejamento), sem FK | Atual; muda na reatribuição (RF-37) |
-| `duracao_planejada_min` | `INTEGER` | — | Sim | Minutos | — |
+| `duracao_planejada_min` | `INTEGER` | — | Sim | Minutos | Vem do plano; ao alterar a janela, passa a ser o fim planejado menos o início planejado (RF-42; UC35, RN3) |
 | `inicio_planejado` | `TIMESTAMP WITH TIME ZONE` | — | Não | Data, hora e fuso | — |
 | `fim_planejado` | `TIMESTAMP WITH TIME ZONE` | — | Não | Data, hora e fuso | — |
 | `obrigatoria` | `BOOLEAN` | — | Sim | Sim ou não | — |
