@@ -183,7 +183,7 @@ else o coordenador atribui operador e janela a cada tarefa, define a obrigatorie
         end
         activate RT
         RT -> S : retomarConfirmacoes(limite)
-        note right of RT : ao iniciar, todos os planos pendentes; a cada minuto, só os com envio\nanterior ao tempo limite da chamada, para não reenviar um plano à espera da resposta
+        note right of RT : ao iniciar, todos os planos pendentes; a cada minuto, limite = momento − tempo limite\nda chamada à Execução em Solo: só os planos cujo envio já terminou sem resposta,\npara não reenviar um plano ainda à espera da resposta
         S -> PR : listarConfirmacaoPendente(limite)
         activate PR
         PR -> DB : SELECT plano WHERE situacao = 'Confirmação pendente' AND envio_pendente_em < limite
