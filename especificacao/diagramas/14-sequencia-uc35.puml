@@ -206,7 +206,7 @@ else escolhe uma tarefa "Aguardando" do caminho crítico (passo 3) e altera
     S --> C : falha
     C --> G : 503
     G --> V : 503
-    V --> CO : o replanejamento não foi confirmado; o resultado aparece em até um minuto\n(retomada, como no UC29): o coordenador confere a tarefa antes de tentar de novo
+    V --> CO : o replanejamento não foi concluído; o resultado aparece quando a Execução em Solo responder\n(retomada a cada minuto, como no UC29): o coordenador confere a tarefa antes de tentar de novo
   else 200 TarefaResumo
     EX --> S : TarefaResumo
     deactivate EX
@@ -409,8 +409,10 @@ else escolhe o responsável, a janela, as predecessoras e as sucessoras, escreve
   deactivate G
   alt 201
     ref over CO, LT : parte 1, passos 7 e 8 – recálculo (UC24) e linha do tempo (UC23) (A3.6)
-  else recusa
+  else 409 ou 422
     V --> CO : o motivo da recusa (E2 a E7); a tarefa não entra no plano
+  else 503
+    V --> CO : a inclusão não foi concluída; o resultado aparece quando a Execução em Solo responder\n(retomada a cada minuto, como no UC29): o coordenador confere o plano antes de tentar de novo
   end
 end
 deactivate V

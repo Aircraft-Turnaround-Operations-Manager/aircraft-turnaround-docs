@@ -313,7 +313,7 @@ else "Pronto para liberação"
     else 403 ou 409 de ação em andamento
       V --> AL : a confirmação não foi concluída, e o turnaround mantém o estado
     else 503
-      V --> AL : a confirmação não foi confirmada pela Execução em Solo; o resultado aparece em até um minuto\n(retomada, como no UC29): a Autoridade de Liberação confere o estado antes de tentar de novo
+      V --> AL : a confirmação não foi concluída; o resultado aparece quando a Execução em Solo responder\n(retomada a cada minuto, como no UC29):\na Autoridade de Liberação confere o estado antes de tentar de novo
     end
   end
 end
