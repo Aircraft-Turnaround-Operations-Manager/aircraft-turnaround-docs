@@ -131,7 +131,15 @@ else o coordenador atribui operador e janela a cada tarefa, define a obrigatorie
         S -> PR : salvar(plano)
         activate PR
         PR -> DB : UPDATE plano SET situacao = 'Confirmação pendente', chave_confirmacao, envio_pendente
-        PR --> S : ok
+        alt E4: falha de gravação antes do envio
+          PR --> S : erro; a transação é desfeita, e nada é enviado à Execução em Solo
+          S --> PC : falha técnica
+          PC --> G : 500
+          G --> V : 500
+          V --> CO : informa a falha (E4.1); a nova tentativa consulta o plano atual\ne refaz o passo 5 (E4.2)
+        else gravado
+          PR --> S : ok
+        end
         deactivate PR
       end
     end
@@ -141,6 +149,7 @@ else o coordenador atribui operador e janela a cada tarefa, define a obrigatorie
     == Passo 6: pedido à Execução em Solo, dona do estado das tarefas (ADR-0015, regra 5) ==
     S -> S : enviarPlano(plano)
     S -> EX : receberPlano(plano)
+    note right of S : o plano leva a chave e o horário-alvo de prontidão (TOBT)\nplanejado, que inicia o TOBT vigente na Execução em Solo (#249)
     activate EX
     EX -> ETC : receberPlano(plano)
     activate ETC
@@ -156,7 +165,7 @@ else o coordenador atribui operador e janela a cada tarefa, define a obrigatorie
       PC --> G : 409
       G --> V : 409
       V --> CO : recusa a alteração e preserva o plano em vigor; o replanejamento fica no UC35 (E3.1)
-    else E4: sem resposta da Execução em Solo, ou queda do Cadastro depois do envio
+    else E4: sem resposta da Execução em Solo, ou queda do Cadastro depois do envio\n(o E4 do item 10 junta este caso às duas falhas de gravação)
       note over EX, ETC : sem resposta dentro do prazo
       deactivate ETC
       EX --> S : falha técnica
@@ -196,10 +205,25 @@ else o coordenador atribui operador e janela a cada tarefa, define a obrigatorie
       activate PUB
       PUB -> DB : INSERT aviso_saida (mesma transação)
       deactivate PUB
-      S --> PC : plano
-      PC --> G : 200 plano
-      G --> V : 200
-      V --> CO : confirmação, com 100% das tarefas atribuídas e nenhuma iniciada (passo 6)
+      alt E4: falha de gravação depois do aceite (plano, tarefa_plano, registro_auditoria ou aviso_saida)
+        DB --> S : erro; a transação inteira é desfeita, sem alteração parcial
+        note right of S : o plano continua "Confirmação pendente", com a mesma chave
+        S --> PC : falha técnica
+        PC --> G : 500
+        G --> V : 500
+        V --> CO : informa a falha (E4.1)
+        note over CO, S
+          E4.2: a nova tentativa reenvia o envio pendente com a mesma chave; a Execução
+          em Solo reconhece a chave (Turnaround.chavePlano) e responde o mesmo aceite,
+          sem aplicar o plano de novo (RNF-20), e o Cadastro grava "Confirmado" uma
+          única vez, com uma auditoria (CT-A054)
+        end note
+      else gravado
+        S --> PC : plano
+        PC --> G : 200 plano
+        G --> V : 200
+        V --> CO : confirmação, com 100% das tarefas atribuídas e nenhuma iniciada (passo 6)
+      end
     end
   end
   deactivate S
