@@ -175,7 +175,7 @@ else escolhe uma tarefa "Aguardando" do caminho crítico (passo 3) e altera
         activate EAU
         EAU -> EDB : INSERT registro_auditoria
         deactivate EAU
-        ERS -> EPUB : registrar(EnvelopeAviso.novo(tipo = aviso de replanejamento (área B), turnaroundId, autorId, causaId = replanejamentoId, dados = tarefaId + janela + predecessoras + versao))
+        ERS -> EPUB : registrar(EnvelopeAviso.novo(tipo = "TarefaReplanejada", turnaroundId, autorId, causaId = replanejamentoId, dados = tarefaId + janela + predecessoras + versao))
         activate EPUB
         EPUB -> EDB : INSERT aviso_saida (mesma transação)
         deactivate EPUB
@@ -239,7 +239,7 @@ else escolhe uma tarefa "Aguardando" do caminho crítico (passo 3) e altera
     deactivate G
 
     == Passos 7 e 8: recálculo e resultado (RN3) ==
-    EPUB -> MQ : publica o replanejamento (publicarPendentes)
+    EPUB -> MQ : publica TarefaReplanejada (publicarPendentes)
     ref over MQ : UC24 – Recalcular projeção, atraso e caminho crítico (A3): o Motor de Eventos\nrecalcula a projeção e o caminho crítico com o plano novo (passo 7)
     V -> V : exibirResultado(turnaroundId)
     V -> LT : abrir(turnaroundId)
@@ -378,7 +378,7 @@ else escolhe o responsável, a janela, as predecessoras e as sucessoras, escreve
           activate EAU
           EAU -> EDB : INSERT registro_auditoria
           deactivate EAU
-          ERS -> EPUB : registrar(EnvelopeAviso.novo(tipo = aviso de inclusão sob demanda (área B), turnaroundId, autorId, causaId = replanejamentoId, dados = tarefa incluída + versao))
+          ERS -> EPUB : registrar(EnvelopeAviso.novo(tipo = "TarefaIncluida", turnaroundId, autorId, causaId = replanejamentoId, dados = tarefa incluída + versao))
           activate EPUB
           EPUB -> EDB : INSERT aviso_saida (mesma transação)
           deactivate EPUB

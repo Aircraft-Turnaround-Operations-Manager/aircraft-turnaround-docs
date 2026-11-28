@@ -25,7 +25,6 @@ box "Exceções e Liberação" #FAFAFA
   participant "ExecucaoEmSoloCliente" as EX <<client>>
   participant "AtualizacaoTobtService" as ATS <<service>>
   participant "AuditoriaService" as AU <<service>>
-  participant "PublicadorAvisos" as PUB <<publisher>>
   database "BancoExcecoesLiberacao" as DB
 end box
 box "Execução em Solo" #FAFAFA
@@ -225,7 +224,7 @@ else "Pronto para liberação"
           activate EAU
           EAU -> EDB : INSERT registro_auditoria
           deactivate EAU
-          ETS -> EPUB : registrar(EnvelopeAviso.novo(tipo = "EstadoTurnaroundAlterado", turnaroundId, autorId, causaId = liberacaoId, dados = estadoAnterior + estadoNovo + versao))
+          ETS -> EPUB : registrar(EnvelopeAviso.novo(tipo = "EstadoTurnaroundAlterado", turnaroundId, autorId, causaId = liberacaoId, dados = estadoAnterior + estadoNovo + ardt + versao))
           activate EPUB
           EPUB -> EDB : INSERT aviso_saida (mesma transação)
           deactivate EPUB
@@ -257,7 +256,7 @@ else "Pronto para liberação"
         deactivate EX
 
         == Passo 7: ARDT e decisão no Exceções e Liberação ==
-        critical transação 2: liberação, auditoria, aviso e conclusão do pedido juntos (ADR-0020)
+        critical transação 2: liberação, auditoria e conclusão do pedido juntos (ADR-0020)
           S -> LR : salvar(liberacao)
           activate LR
           LR -> DB : INSERT liberacao (id = liberacaoId, turnaround_id, ardt = horarioConfirmacao,\nautor_id, registrada_em)
@@ -270,10 +269,6 @@ else "Pronto para liberação"
           activate ATS
           ref over ATS, DB : UC34, E3 – encerra a solicitação aberta com o motivo "Turnaround liberado"\ne a retira da tela do Coordenador de Turnaround
           deactivate ATS
-          S -> PUB : registrar(EnvelopeAviso.novo(tipo = "TurnaroundLiberado", turnaroundId, autorId, causaId = liberacaoId, dados = liberacaoId + ardt))
-          activate PUB
-          PUB -> DB : INSERT aviso_saida (mesma transação)
-          deactivate PUB
           S -> PS : concluir(pedido)
           activate PS
           PS -> PPR : salvar(pedido)
@@ -324,15 +319,11 @@ EPUB -> EPUB : publicarPendentes()
 activate EPUB
 EPUB -> MQ : publica EstadoTurnaroundAlterado ("Liberado")
 deactivate EPUB
-PUB -> PUB : publicarPendentes()
-activate PUB
-PUB -> MQ : publica TurnaroundLiberado (ARDT)
-PUB -> DB : UPDATE aviso_saida SET publicado_em
-deactivate PUB
 note right of MQ
-  O Monitoramento copia o estado "Liberado" (aplicarEstado)
-  e o ARDT, que encerra o gatilho de prontidão não registrada
-  em TOBT + 5 (UC25, RN5; RF-31). "Liberado" é ato interno:
+  O Monitoramento aplica o estado "Liberado" e o ARDT
+  desse aviso por um método só, pela versão do turnaround
+  (aplicarLiberacao; #275, #297). O ARDT encerra o gatilho
+  de prontidão não registrada em TOBT + 5 (UC25, RN5; RF-31). "Liberado" é ato interno:
   o acionamento e o push-back continuam com o controle de
   tráfego aéreo (ATC), fora do sistema (RN5); a saída da
   posição é registrada no UC37.

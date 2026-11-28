@@ -175,7 +175,7 @@ else
           activate EAU
           EAU -> EDB : INSERT registro_auditoria
           deactivate EAU
-          EAS -> EPUB : registrar(EnvelopeAviso.novo(tipo = aviso da troca de responsável (área B), turnaroundId, autorId, causaId = reatribuicaoId, dados = tarefaId + responsavelId + versao))
+          EAS -> EPUB : registrar(EnvelopeAviso.novo(tipo = "TarefaReatribuida", turnaroundId, autorId, causaId = reatribuicaoId, dados = tarefaId + responsavelId + versao))
           activate EPUB
           EPUB -> EDB : INSERT aviso_saida (mesma transação)
           deactivate EPUB
@@ -262,7 +262,7 @@ deactivate V
 == Depois da gravação ==
 EPUB -> EPUB : publicarPendentes()
 activate EPUB
-EPUB -> MQ : publica a troca de responsável
+EPUB -> MQ : publica TarefaReatribuida
 EPUB -> EDB : UPDATE aviso_saida SET publicado_em
 deactivate EPUB
 note right of MQ : o Monitoramento copia o responsável pela versão da tarefa\n(aplicarResponsavel; item 12, seção 12.5.2)
