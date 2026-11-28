@@ -239,7 +239,7 @@ Tarefa do plano inicial e do catálogo copiado (RF-5, RF-6); o UUID da tarefa na
 | `tipo_atividade` | `VARCHAR(20)` | — | Sim | Mesmo domínio de `tarefa_modelo.tipo_atividade` (B.1.8) | Cópia |
 | `equipe_id` | `CHAR(36)` | FK | Sim | Identificador de `equipe` | — |
 | `responsavel_id` | `CHAR(36)` | FK | Não | Identificador de `usuario` | Responsável no plano inicial; o atual é da Execução em Solo |
-| `duracao_planejada_min` | `INTEGER` | — | Sim | Minutos | — |
+| `duracao_planejada_min` | `INTEGER` | — | Sim | Minutos; maior que zero | Copiada do modelo (RF-6); com a janela definida, o fim planejado menos o início planejado (RF-5) |
 | `inicio_planejado` | `TIMESTAMP WITH TIME ZONE` | — | Não | Data, hora e fuso | — |
 | `fim_planejado` | `TIMESTAMP WITH TIME ZONE` | — | Não | Data, hora e fuso | — |
 | `obrigatoria` | `BOOLEAN` | — | Sim | Sim ou não | — |
@@ -251,7 +251,9 @@ Tarefa do plano inicial e do catálogo copiado (RF-5, RF-6); o UUID da tarefa na
 
 - CHECK (sob_demanda OR NOT acionada)
 - CHECK (fim_planejado > inicio_planejado)
+- CHECK (duracao_planejada_min > 0)
 - Regra: na confirmação, toda tarefa do plano (regular ou acionada) tem responsável, início e fim
+- Regra: com início e fim planejados, `duracao_planejada_min` é o fim planejado menos o início planejado, em minutos (RF-5)
 
 ### B.1.14 `dependencia_tarefa_plano`
 
