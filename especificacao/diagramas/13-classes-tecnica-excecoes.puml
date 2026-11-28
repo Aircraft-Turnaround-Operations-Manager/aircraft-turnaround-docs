@@ -31,5 +31,6 @@ restore excecoes.ExecucaoEmSoloCliente
 restore execucao.TurnaroundController
 restore execucao.TurnaroundService
 restore execucao.MudancaEstado
+restore execucao.ChavePedidoRepository
 restore cadastro.UsuarioController
 @enduml

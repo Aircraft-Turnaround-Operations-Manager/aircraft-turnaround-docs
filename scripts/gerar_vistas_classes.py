@@ -22,13 +22,13 @@ def de(ns, *est):
     return [k for k, v in classes.items() if k.startswith(ns + '.') and v in est]
 
 VISTAS = {
-  'visao-geral': ('Visão geral das classes de negócio', [k for k, v in classes.items() if v == 'entity' and k.split('.')[0] not in ('comum',) and k != 'excecoes.PedidoPendente'], 'todas', 'left to right direction\n'
+  'visao-geral': ('Visão geral das classes de negócio', [k for k, v in classes.items() if v == 'entity' and k.split('.')[0] not in ('comum',) and k not in ('excecoes.PedidoPendente', 'execucao.ChavePedido')], 'todas', 'left to right direction\n'
                   "' pacotes na ordem da seção 13.4 e do ciclo do turnaround\n"
                   'cadastro.Plano -[hidden]down- execucao.Turnaround\n'
                   'execucao.Turnaround -[hidden]down- monitoramento.TurnaroundMonitorado\n'
                   'monitoramento.TurnaroundMonitorado -[hidden]down- excecoes.TurnaroundReferencia'),
   'negocio-cadastro': ('Classes de negócio — Cadastro e Planejamento', de('cadastro', 'entity', 'enumeration'), None, ''),
-  'negocio-execucao': ('Classes de negócio — Execução em Solo', de('execucao', 'entity', 'enumeration'), None, ''),
+  'negocio-execucao': ('Classes de negócio — Execução em Solo', [k for k in de('execucao', 'entity', 'enumeration') if 'ChavePedido' not in k], None, ''),
   'negocio-monitoramento': ('Classes de negócio — Monitoramento', de('monitoramento', 'entity', 'enumeration'), None, ''),
   'negocio-excecoes': ('Classes de negócio — Exceções e Liberação', [k for k in de('excecoes', 'entity', 'enumeration') if 'Pedido' not in k], None, ''),
   'contrato': ('Contrato entre os serviços e infraestrutura comum', [k for k in classes if k.split('.')[0] in ('contrato', 'comum')] +
@@ -37,7 +37,8 @@ VISTAS = {
                ], None, ''),
   'pedidos-pendentes': ('Pedidos pendentes do Exceções e Liberação à Execução em Solo',
                ['excecoes.RetomadaPedidos', 'excecoes.PedidoService', 'excecoes.PedidoPendenteRepository', 'excecoes.PedidoPendente',
-                'excecoes.TipoPedido', 'excecoes.SituacaoPedido'], None, ''),
+                'excecoes.TipoPedido', 'excecoes.SituacaoPedido',
+                'execucao.ChavePedidoRepository', 'execucao.ChavePedido', 'execucao.SituacaoChavePedido'], None, ''),
 }
 def tec(nome, titulo, lista):
     VISTAS[nome] = (titulo, lista, 'entidades', '')
@@ -96,7 +97,7 @@ tec('tecnica-excecoes', 'Exceções, atualização do TOBT e ação sobre o aler
   'excecoes.ExcecaoService', 'excecoes.AcaoAlertaService', 'excecoes.AtualizacaoTobtService', 'excecoes.PedidoService',
   'excecoes.ExcecaoRepository', 'excecoes.TurnaroundReferenciaRepository', 'excecoes.CodigoAtrasoRepository', 'excecoes.AcaoAlertaRepository',
   'excecoes.SolicitacaoAtualizacaoTobtRepository', 'excecoes.AtualizacaoTobtRepository', 'excecoes.ExecucaoEmSoloCliente',
-  'execucao.TurnaroundController', 'execucao.TurnaroundService', 'execucao.MudancaEstado',
+  'execucao.TurnaroundController', 'execucao.TurnaroundService', 'execucao.MudancaEstado', 'execucao.ChavePedidoRepository',
   'cadastro.UsuarioController'])
 tec('tecnica-reatribuicao-replanejamento', 'Reatribuição e replanejamento', [
   'excecoes.ReatribuicaoView', 'excecoes.ReplanejamentoView',
@@ -105,7 +106,7 @@ tec('tecnica-reatribuicao-replanejamento', 'Reatribuição e replanejamento', [
   'excecoes.ReatribuicaoRepository', 'excecoes.ReplanejamentoRepository', 'excecoes.ExecucaoEmSoloCliente',
   'excecoes.OperadorDisponivel', 'excecoes.OperadorAtivo', 'excecoes.TarefaResumo', 'excecoes.TurnaroundReferenciaRepository',
   'excecoes.AcaoAlertaService', 'monitoramento.LinhaDoTempoView',
-  'execucao.AtribuicaoController', 'execucao.ReplanejamentoController', 'execucao.AtribuicaoService', 'execucao.ReplanejamentoService',
+  'execucao.AtribuicaoController', 'execucao.ReplanejamentoController', 'execucao.AtribuicaoService', 'execucao.ReplanejamentoService', 'execucao.ChavePedidoRepository',
   'execucao.CadastroCliente', 'execucao.OperadorDisponivel', 'execucao.OperadorAtivo', 'execucao.TarefaResumo',
   'cadastro.EquipeController'])
 tec('tecnica-liberacao', 'Liberação e saída da posição', [

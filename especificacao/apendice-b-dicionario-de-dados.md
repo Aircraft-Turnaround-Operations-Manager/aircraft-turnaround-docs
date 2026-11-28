@@ -610,6 +610,16 @@ Avisos já recebidos, para descartar o repetido (ADR-0016).
 | `aviso_id` | `CHAR(36)` | PK | Sim | UUID | id do envelope recebido |
 | `processado_em` | `TIMESTAMP WITH TIME ZONE` | — | Sim | Data, hora e fuso | Quando foi processado |
 
+### B.2.16 `chave_pedido` (técnica)
+
+Chave de cada pedido do Exceções e Liberação (abertura e encerramento da exceção, reatribuição, replanejamento e liberação), gravada na mesma transação do pedido aplicado ou da consulta que o dá como não aplicado; a consulta da retomada responde por ela, e o pedido que chega com uma chave já dada como não aplicada é recusado (ADR-0020; RNF-20).
+
+| Campo | Tipo | Chave | Obrigatório | Domínio ou valores | Descrição |
+|---|---|---|---|---|---|
+| `registro_id` | `CHAR(36)` | PK | Sim | UUID | Chave do registro que o pedido cria no Exceções e Liberação (`pedido_pendente.registro_id`) |
+| `situacao` | `VARCHAR(20)` | — | Sim | Aplicado, Não aplicado | Aplicado = gravada pelo pedido; Não aplicado = gravada pela consulta antes do pedido |
+| `gravado_em` | `TIMESTAMP WITH TIME ZONE` | — | Sim | Data, hora e fuso | Quando a chave foi gravada |
+
 
 ## B.3 Monitoramento
 

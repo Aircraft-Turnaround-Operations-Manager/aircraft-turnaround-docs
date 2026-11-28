@@ -26,6 +26,7 @@ restore execucao.AtribuicaoController
 restore execucao.ReplanejamentoController
 restore execucao.AtribuicaoService
 restore execucao.ReplanejamentoService
+restore execucao.ChavePedidoRepository
 restore execucao.CadastroCliente
 restore execucao.OperadorDisponivel
 restore execucao.OperadorAtivo

@@ -133,7 +133,6 @@ namespace comum {
     + salvar(registro: RegistroAuditoria): void
     + listarPorTurnaround(turnaroundId: UUID): List<RegistroAuditoria>
     + listarParaAnonimizar(limite: DateTime, turnaroundIds: List<UUID>): List<RegistroAuditoria>
-    + existeCausa(causaId: UUID): Boolean
   }
 
   interface AvisoSaidaRepository <<repository>> {
@@ -150,7 +149,6 @@ namespace comum {
     - repositorio: RegistroAuditoriaRepository
     + registrar(objeto: String, objetoId: String, acao: AcaoAuditoria, autorId: UUID, causaId: UUID, turnaroundId: UUID, valoresAnteriores: String, valoresNovos: String): void
     + registrarAutomatico(objeto: String, objetoId: String, acao: AcaoAuditoria, causaId: UUID, gatilho: String, turnaroundId: UUID, valoresAnteriores: String, valoresNovos: String): void
-    + existeCausa(causaId: UUID): Boolean
     + anonimizarVencidos(momento: DateTime, turnaroundsVencidos: List<UUID>): void
   }
 
