@@ -3,7 +3,8 @@
 ' (UC25) e o AvisoChecagemService (UC27), acionados por aviso ou pelo AgendadorMinuto. Os painéis (UC22 e UC23) são
 ' consultados por GraphQL e atualizados por WebSocket (ADR-0016, ponto 3); as demais telas usam REST.
 ' Gravação pelo todo: TurnaroundMonitoradoRepository.salvar grava a cópia das tarefas; o recálculo e a aplicação de
-' um aviso travam a linha do turnaround (buscarComTrava). Toda mudança que o coordenador vê (recálculo, alerta,
+' um aviso travam a linha do turnaround (buscarComTrava). A entrada em "Pronto para liberação" encerra sem autor o aviso de
+' checagem aberto (CopiaService.aplicarEstado → AvisoChecagemService.encerrarPorProntidao; UC27 RN8). Toda mudança que o coordenador vê (recálculo, alerta,
 ' cópia de estado, marco ou previsão, aviso de checagem) monta a linha de novo e a envia pelo PainelNotificador.
 
 namespace monitoramento {
@@ -193,6 +194,7 @@ namespace monitoramento {
     - autorChecagemId: UUID [0..1]
     + estaEncerrado(): Boolean
     + registrarChecagem(autorId: UUID, momento: DateTime): void
+    + encerrarSemChecagem(momento: DateTime): void
   }
 
   class AtualizacaoTobtMonitorada <<entity>> {
@@ -391,6 +393,7 @@ namespace monitoramento {
     + emitirDevidos(momento: DateTime): void
     + listarAbertos(): List<AvisoChecagem>
     + registrarChecagem(avisoId: UUID, autorId: UUID): AvisoChecagem
+    + encerrarPorProntidao(turnaroundId: UUID, momento: DateTime): void
   }
 
   class IndicadorService <<service>> {
@@ -402,13 +405,16 @@ namespace monitoramento {
 
   ' Ordem dos avisos (item 12, seção 12.5.2): tarefa, estado e marcos pela versão; previsão e TOBT vigente pelo ocorridoEm.
   ' aplicarPlano não sobrescreve a tarefa que já recebeu aviso da Execução em Solo (versaoOrigem > 0),
-  ' e aplicarTarefa de tarefa desconhecida cria a cópia com o que o aviso traz (item 12, seção 12.4).
+  ' e aplicarTarefa de tarefa desconhecida cria a cópia com o que o aviso traz (item 12, seção 12.5.3).
+  ' O aviso que traz marco e estado (chegada e encerramento) é aplicado por um método só, com uma conferência da versão:
+  ' fora de ordem, nada é aplicado; senão, aplica o marco e o estado (TurnaroundMonitorado.aplicarMarco e aplicarEstado) e grava os dois de uma vez.
   class CopiaService <<service>> {
     - turnarounds: TurnaroundMonitoradoRepository
     - tarefas: TarefaMonitoradaRepository
     - atualizacoes: AtualizacaoTobtMonitoradaRepository
     - recalculo: RecalculoService
     - alertas: AlertaService
+    - checagens: AvisoChecagemService
     - painel: PainelService
     - notificador: PainelNotificador
     + aplicarTurnaroundAberto(turnaround: TurnaroundMonitorado): void
@@ -418,6 +424,8 @@ namespace monitoramento {
     + aplicarResponsavel(turnaroundId: UUID, tarefaId: UUID, responsavelId: UUID, versao: Integer): void
     + aplicarMarco(turnaroundId: UUID, tipo: MarcoMonitorado, horario: DateTime, versao: Integer, causaId: UUID): void
     + aplicarEstado(turnaroundId: UUID, estado: EstadoTurnaround, momento: DateTime, versao: Integer): void
+    + aplicarChegada(turnaroundId: UUID, aibt: DateTime, momento: DateTime, versao: Integer, causaId: UUID): void
+    + aplicarEncerramento(turnaroundId: UUID, aobt: DateTime, momento: DateTime, versao: Integer, causaId: UUID): void
     + aplicarTobtVigente(atualizacao: AtualizacaoTobtMonitorada): void
   }
 
@@ -552,6 +560,7 @@ namespace monitoramento {
   monitoramento.CopiaService --> monitoramento.AtualizacaoTobtMonitoradaRepository
   monitoramento.CopiaService --> monitoramento.RecalculoService
   monitoramento.CopiaService --> monitoramento.AlertaService
+  monitoramento.CopiaService --> monitoramento.AvisoChecagemService
   monitoramento.CopiaService --> monitoramento.PainelService
   monitoramento.CopiaService --> monitoramento.PainelNotificador
   monitoramento.RotinaAnonimizacaoMonitoramento --> monitoramento.TurnaroundMonitoradoRepository
