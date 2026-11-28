@@ -137,6 +137,7 @@ else o coordenador atribui operador e janela a cada tarefa, define a obrigatorie
           PC --> G : 500
           G --> V : 500
           V --> CO : informa a falha (E4.1); a nova tentativa consulta o plano atual\ne refaz o passo 5 (E4.2)
+          note right of S : com o banco parado, a falha já ocorre na leitura com trava do passo 5,\ncom o mesmo 500, e nada é gravado (CT-A054)
         else gravado
           PR --> S : ok
         end
@@ -216,7 +217,7 @@ else o coordenador atribui operador e janela a cada tarefa, define a obrigatorie
           E4.2: a nova tentativa reenvia o envio pendente com a mesma chave; a Execução
           em Solo reconhece a chave (Turnaround.chavePlano) e responde o mesmo aceite,
           sem aplicar o plano de novo (RNF-20), e o Cadastro grava "Confirmado" uma
-          única vez, com uma auditoria (CT-A054)
+          única vez, com uma auditoria
         end note
       else gravado
         S --> PC : plano
