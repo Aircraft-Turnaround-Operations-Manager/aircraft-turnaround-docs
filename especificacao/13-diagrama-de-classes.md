@@ -114,7 +114,7 @@ UC12 a UC19 e UC37. A `FilaRegistrosSemConexao` guarda no celular o registro e a
 
 ### 13.5.4 Motor de Eventos: marcos, propagação, recálculo e alertas
 
-UC20, UC21, UC24, UC25 e o aviso de checagem do UC27. O `AgendadorMinuto` roda em intervalo menor que 5 segundos: confere os gatilhos que dependem do horário a cada execução e recalcula na virada do minuto (RF-22). A cópia no Monitoramento segue a ordem dos avisos do item 12 (seção 12.4): o aviso de tarefa só é aplicado se a versão for maior que a guardada, e o plano não sobrescreve a tarefa que já recebeu aviso da Execução em Solo.
+UC20, UC21, UC24, UC25 e o aviso de checagem do UC27. O `AgendadorMinuto` roda em intervalo menor que 5 segundos: confere os gatilhos que dependem do horário a cada execução e recalcula na virada do minuto (RF-22). A cópia no Monitoramento segue a ordem dos avisos do item 12 (seção 12.5.2): o aviso de tarefa só é aplicado se a versão for maior que a guardada, e o plano não sobrescreve a tarefa que já recebeu aviso da Execução em Solo. O aviso que traz marco e estado com a mesma versão, a chegada e o encerramento, é aplicado por um método só, com uma conferência da versão (`CopiaService.aplicarChegada` e `aplicarEncerramento`).
 
 A primeira vista mostra a parte do Motor de Eventos na Execução em Solo, que grava os marcos e propaga o estado; a segunda, a parte no Monitoramento, que recebe os avisos, recalcula e emite os alertas.
 
@@ -124,7 +124,7 @@ A primeira vista mostra a parte do Motor de Eventos na Execução em Solo, que g
 
 ### 13.5.5 Painel, linha do tempo, alertas, checagem e indicadores
 
-UC22, UC23, UC26, UC27 e UC28. Os painéis (UC22 e UC23) são lidos por GraphQL, como decidido na ADR-0016 ("GraphQL só nos painéis"). Toda mudança que o Coordenador de Turnaround vê (recálculo, alerta emitido ou encerrado, cópia de estado, marco ou previsão, aviso de checagem) monta a linha do painel de novo e a envia pelo `PainelNotificador`, que também mostra o aviso do alerta sobre a tela e tira do painel o turnaround "Fora de bloco". As telas buscam no Cadastro o nome das pessoas e das equipes.
+UC22, UC23, UC26, UC27 e UC28. Os painéis (UC22 e UC23) são lidos por GraphQL, como decidido na ADR-0016 ("GraphQL só nos painéis"). Toda mudança que o Coordenador de Turnaround vê (recálculo, alerta emitido ou encerrado, cópia de estado, marco ou previsão, aviso de checagem) monta a linha do painel de novo e a envia pelo `PainelNotificador`, que também mostra o aviso do alerta sobre a tela e tira do painel o turnaround "Fora de bloco". Quando o turnaround entra em "Pronto para liberação" com o aviso de checagem aberto, a cópia do estado (`CopiaService.aplicarEstado`) pede ao `AvisoChecagemService.encerrarPorProntidao` que encerre o aviso sem autor (UC27, RN8). As telas buscam no Cadastro o nome das pessoas e das equipes.
 
 ![Diagrama de classes — acompanhamento](diagramas/13-classes-tecnica-acompanhamento.png)
 
