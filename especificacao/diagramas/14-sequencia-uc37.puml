@@ -51,7 +51,7 @@ UC --> G : 200 nome de quem confirmou a prontidão
 deactivate UC
 G --> V : 200
 deactivate G
-note right of V : TOBT, ARDT e quem confirmou a prontidão são cópias,\nsó para exibir (item 12, seção 12.5.2); o nome vem do Cadastro
+note right of V : TOBT vigente e quem confirmou a prontidão são cópias, só para exibir\n(item 12, seção 12.5.2); o ARDT também vai ao Monitoramento (#275);\no nome vem do Cadastro
 V --> OP : aeronave, posição, "Liberado", TOBT, ARDT, quem confirmou\na prontidão e "Registrar saída da posição" (passo 2)
 
 == Passos 3 a 5: confirmação ==
@@ -155,8 +155,8 @@ note right of MQ
   Cadastro: TurnaroundService.aplicarEncerramento(turnaroundId,
   aobt, usuarioIds), prazo do RNF-6 (ADR-0023, ponto 6);
   Exceções e Liberação: aplicarAobt(turnaroundId, aobt);
-  Monitoramento: aplicarMarco(AOBT) e aplicarEstado, e o
-  turnaround sai do painel (UC22).
+  Monitoramento: aplicarEncerramento, e o turnaround
+  sai do painel (UC22).
 end note
 
 == E3: registro de tarefa no turnaround encerrado (depois do passo 7) ==
