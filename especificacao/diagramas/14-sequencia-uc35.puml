@@ -169,13 +169,13 @@ else escolhe uma tarefa "Aguardando" do caminho crítico (passo 3) e altera
         end
         ERS -> ETR : salvar(turnaround)
         activate ETR
-        ETR -> EDB : UPDATE tarefa SET inicio_planejado, fim_planejado, versao\nou DELETE / INSERT dependencia_tarefa
+        ETR -> EDB : UPDATE tarefa SET inicio_planejado, fim_planejado,\nduracao_planejada_min = fim − início (RN3; RF-42), versao\nou DELETE / INSERT dependencia_tarefa
         deactivate ETR
         ERS -> EAU : registrar(objeto = "tarefa", objetoId = tarefaId, acao = "Alteração", autorId, causaId = replanejamentoId, turnaroundId, valoresAnteriores = janela ou predecessoras anteriores, valoresNovos = janela ou predecessoras novas)
         activate EAU
         EAU -> EDB : INSERT registro_auditoria
         deactivate EAU
-        ERS -> EPUB : registrar(EnvelopeAviso.novo(tipo = "TarefaReplanejada", turnaroundId, autorId, causaId = replanejamentoId, dados = tarefaId + janela + predecessoras + versao))
+        ERS -> EPUB : registrar(EnvelopeAviso.novo(tipo = "TarefaReplanejada", turnaroundId, autorId, causaId = replanejamentoId, dados = tarefaId + janela + duracaoPlanejadaMin + predecessoras + versao))
         activate EPUB
         EPUB -> EDB : INSERT aviso_saida (mesma transação)
         deactivate EPUB
